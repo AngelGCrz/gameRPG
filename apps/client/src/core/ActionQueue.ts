@@ -1,4 +1,4 @@
-export type Action = "interact" | "cancel" | "collection" | "inventory";
+export type Action = "interact" | "cancel" | "collection" | "inventory" | "journal";
 
 /**
  * Acciones discretas del jugador (pulsaciones). Se consumen una sola vez, en el

@@ -199,10 +199,10 @@ function buildBrezal() {
   ]);
 
   m.group("npcs", [
-    m.point("npc", "Oriel", 12, 25, { displayName: "Oriel", look: "mentor", wanderRadius: 0, dialogue: "¡Por fin despiertas!|El prado al este está lleno de Vaelkin salvajes.|Si te acercas a uno, empezará un encuentro." }),
-    m.point("npc", "Mirr", 17, 25, { displayName: "Mirr", look: "merchant", wanderRadius: 1, dialogue: "¡Bienvenido a la tienda de Mirr!|Todavía estoy colocando el género. Vuelve pronto." }),
-    m.point("npc", "Nilo", 20, 30, { displayName: "Nilo", look: "kid", wanderRadius: 3, dialogue: "¿Has visto la cueva del norte?|Dicen que dentro hay cristales que brillan." }),
-    m.point("npc", "Pescadora", 36, 18, { displayName: "Bera", look: "fisher", wanderRadius: 2, dialogue: "Hoy el mar está tranquilo.|Los Nubrí juegan en la orilla al atardecer." }),
+    m.point("npc", "Oriel", 12, 25, { key: "oriel", displayName: "Oriel", look: "mentor", wanderRadius: 0, dialogue: "¡Por fin despiertas!|El prado al este está lleno de Vaelkin salvajes.|Si te acercas a uno, empezará un encuentro." }),
+    m.point("npc", "Mirr", 17, 25, { key: "mirr", displayName: "Mirr", look: "merchant", wanderRadius: 1, dialogue: "¡Bienvenido a la tienda de Mirr!|Todavía estoy colocando el género. Vuelve pronto." }),
+    m.point("npc", "Nilo", 20, 30, { key: "nilo", displayName: "Nilo", look: "kid", wanderRadius: 3, dialogue: "¿Has visto la cueva del norte?|Dicen que dentro hay cristales que brillan." }),
+    m.point("npc", "Pescadora", 36, 18, { key: "bera", displayName: "Bera", look: "fisher", wanderRadius: 2, dialogue: "Hoy el mar está tranquilo.|Los Nubrí juegan en la orilla al atardecer." }),
   ]);
 
   m.group("spawns", [
@@ -242,7 +242,7 @@ function buildCueva() {
   }
   m.group("decor", decor);
   m.group("interactive", [m.point("sign", "Inscripción", 9, 15, { text: "Una inscripción antigua: «Donde canta el cristal, despierta el eco»." })]);
-  m.group("npcs", [m.point("npc", "Explorador", 14, 15, { displayName: "Doran", look: "guard", wanderRadius: 0, dialogue: "La Custodia vigila esta cueva.|Los Tallux de aquí son más tercos que los del prado." })]);
+  m.group("npcs", [m.point("npc", "Explorador", 14, 15, { key: "doran", displayName: "Doran", look: "guard", wanderRadius: 0, dialogue: "La Custodia vigila esta cueva.|Los Tallux de aquí son más tercos que los del prado." })]);
   m.group("spawns", [m.rect("creature_zone", "Galería", 3, 6, 18, 6, { table: "cueva-galeria", max: 3, respawnSeconds: 12 })]);
   m.group("transitions", [m.rect("transition", "Salida", 11, 19, 3, 1, { targetMap: "brezal", targetSpawn: "from_cueva" })]);
   m.group("spawn_points", [m.point("player_spawn", "default", 12.5, 17.5), m.point("player_spawn", "from_brezal", 12.5, 17.5)]);

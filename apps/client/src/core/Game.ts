@@ -14,6 +14,10 @@ import { BattleScreen } from "../ui/battle/BattleScreen";
 import { CollectionScreen } from "../ui/collection/CollectionScreen";
 import { Formatter } from "../ui/format";
 import { InventoryScreen } from "../ui/InventoryScreen";
+import { QuestJournal } from "../ui/quests/QuestJournal";
+import { QuestOfferScreen } from "../ui/quests/QuestOfferScreen";
+import { QuestTracker } from "../ui/quests/QuestTracker";
+import { QuestController } from "../scenes/QuestController";
 import { StarterScreen } from "../ui/StarterScreen";
 import { UiRoot } from "../ui/UiRoot";
 import { ActionQueue } from "./ActionQueue";
@@ -59,6 +63,10 @@ export async function startGame(gameRoot: HTMLElement, uiRoot: HTMLElement): Pro
   ui.mount(new BattleScreen(bus, client, fmt, portrait).root);
   ui.mount(new CollectionScreen(bus, client, fmt, portrait, () => scene.region).root);
   ui.mount(new InventoryScreen(bus, client, portrait, () => scene.region).root);
+  ui.mount(new QuestTracker(bus).root);
+  ui.mount(new QuestJournal(bus, client).root);
+  ui.mount(new QuestOfferScreen(bus, client).root);
+  const quests = new QuestController(client, bus, mode);
   const starter = new StarterScreen(client, fmt, portrait);
   ui.mount(starter.root);
 
@@ -68,8 +76,9 @@ export async function startGame(gameRoot: HTMLElement, uiRoot: HTMLElement): Pro
     mode.set("menu");
     await starter.choose(player);
     mode.set("explore");
-    bus.emit("toast", { text: "Pulsa C para ver tu colección. Acércate a una criatura salvaje para combatir.", kind: "info" });
+    bus.emit("toast", { text: "Pulsa C para ver tu colección y J para tus misiones. Habla con Oriel para empezar.", kind: "info" });
   }
+  await quests.start();
   const tick = () => scene.update(app.ticker.deltaMS / 1000);
   app.ticker.add(tick);
 
@@ -86,6 +95,7 @@ export async function startGame(gameRoot: HTMLElement, uiRoot: HTMLElement): Pro
     app.ticker.remove(tick);
     window.removeEventListener("keydown", onDebugKey);
     environment.dispose();
+    quests.dispose();
     scene.dispose();
     input.dispose();
     ui.dispose();

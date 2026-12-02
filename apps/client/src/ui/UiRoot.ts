@@ -36,7 +36,7 @@ export class UiRoot {
     debugVisible = false,
   ) {
     this.debugPanel.classList.toggle("hidden", !debugVisible);
-    const help = el("div", "hud-help", `WASD/flechas: mover · Shift: correr · E/Espacio: interactuar · C: colección · I: inventario · Rueda o +/−: zoom · F3: depuración${debugVisible ? " · N/K: hora/clima" : ""}`);
+    const help = el("div", "hud-help", `WASD/flechas: mover · Shift: correr · E/Espacio: interactuar · C: colección · I: inventario · J: misiones · Rueda o +/−: zoom · F3: depuración${debugVisible ? " · N/K: hora/clima" : ""}`);
     this.dialogue.append(this.dialogueSpeaker, this.dialogueText, this.dialogueHint);
 
     root.append(this.mapName, this.env, help, this.prompt, this.dialogue, this.debugPanel, this.toasts, this.fader);

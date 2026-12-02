@@ -1,0 +1,98 @@
+{
+  "dailyCount": 3,
+  "weeklyCount": 2,
+  "npcs": {
+    "oriel": { "name": "Oriel", "region": "brezal" },
+    "mirr": { "name": "Mirr", "region": "brezal" },
+    "nilo": { "name": "Nilo", "region": "brezal" },
+    "bera": { "name": "Bera", "region": "brezal" },
+    "doran": { "name": "Doran", "region": "cueva" }
+  },
+  "quests": [
+    {
+      "id": "m1-primeros-pasos", "type": "main", "title": "Primeros pasos",
+      "description": "Oriel quiere comprobar que puedes vincularte con los Vaelkin salvajes.",
+      "giver": "oriel",
+      "objectives": [{ "type": "talk", "npc": "oriel" }, { "type": "capture", "count": 1 }],
+      "rewards": { "items": { "sello-superior": 3 }, "shards": 50 }
+    },
+    {
+      "id": "m2-ecos-cueva", "type": "main", "title": "Ecos en la cueva",
+      "description": "Algo resuena en la cueva del norte. Doran, de la Custodia, la vigila.",
+      "giver": "oriel", "requires": ["m1-primeros-pasos"],
+      "objectives": [{ "type": "visit", "region": "cueva" }, { "type": "talk", "npc": "doran" }],
+      "rewards": { "items": { "balsamo": 3 }, "shards": 100 }
+    },
+    {
+      "id": "m3-canto-cristal", "type": "main", "title": "El canto del cristal",
+      "description": "Doran sospecha que las criaturas de la cueva están inquietas. Investiga.",
+      "giver": "doran", "requires": ["m2-ecos-cueva"],
+      "objectives": [{ "type": "defeat", "count": 3, "region": "cueva" }, { "type": "capture", "count": 1, "species": ["nocthel"] }],
+      "rewards": { "items": { "piedra-lunar": 1 }, "shards": 150 }
+    },
+    {
+      "id": "s-nilo-chispas", "type": "side", "title": "Chispas en el prado",
+      "description": "Nilo quiere ver de cerca a los Zumbit del prado.",
+      "giver": "nilo",
+      "objectives": [{ "type": "capture", "count": 2, "species": ["zumbit"] }],
+      "rewards": { "items": { "sello-basico": 5 } }
+    },
+    {
+      "id": "s-bera-orilla", "type": "side", "title": "La orilla tranquila",
+      "description": "Bera cree que los Vaelkin de Marea sienten la lluvia antes que nadie.",
+      "giver": "bera",
+      "objectives": [{ "type": "capture", "count": 1, "elements": ["marea"] }],
+      "rewards": { "items": { "sello-marea": 3 }, "shards": 60 }
+    },
+    {
+      "id": "s-mirr-material", "type": "side", "title": "Material para la tienda",
+      "description": "Mirr necesita Esquirlas de Vaelkin derrotados para abrir la tienda.",
+      "giver": "mirr",
+      "objectives": [{ "type": "defeat", "count": 5 }],
+      "rewards": { "items": { "balsamo": 2 }, "shards": 120 }
+    },
+    {
+      "id": "s-crecer-juntos", "type": "side", "title": "Crecer juntos",
+      "description": "Oriel quiere ver cómo evoluciona uno de tus compañeros.",
+      "giver": "oriel", "requires": ["m1-primeros-pasos"],
+      "objectives": [{ "type": "evolve", "count": 1 }],
+      "rewards": { "shards": 200 }
+    },
+    {
+      "id": "d-capturas", "type": "daily", "title": "Captura del día",
+      "description": "Captura tres Vaelkin cualesquiera.",
+      "objectives": [{ "type": "capture", "count": 3 }],
+      "rewards": { "items": { "sello-basico": 3 }, "shards": 40 }
+    },
+    {
+      "id": "d-combates", "type": "daily", "title": "Entrenamiento diario",
+      "description": "Derrota a cinco Vaelkin salvajes.",
+      "objectives": [{ "type": "defeat", "count": 5 }],
+      "rewards": { "shards": 60 }
+    },
+    {
+      "id": "d-nocturna", "type": "daily", "title": "Ronda nocturna",
+      "description": "Captura un Vaelkin de noche.",
+      "objectives": [{ "type": "capture", "count": 1, "conditions": { "timeOfDay": ["night"] } }],
+      "rewards": { "items": { "sello-nocturno": 1 }, "shards": 50 }
+    },
+    {
+      "id": "d-cuidados", "type": "daily", "title": "Cuidados",
+      "description": "Usa un objeto de curación con tus criaturas.",
+      "objectives": [{ "type": "useItem", "item": "balsamo", "count": 1 }],
+      "rewards": { "items": { "balsamo": 2 }, "shards": 30 }
+    },
+    {
+      "id": "w-coleccionista", "type": "weekly", "title": "Coleccionista",
+      "description": "Captura diez Vaelkin esta semana.",
+      "objectives": [{ "type": "capture", "count": 10 }],
+      "rewards": { "items": { "sello-superior": 3 }, "shards": 300 }
+    },
+    {
+      "id": "w-veterano", "type": "weekly", "title": "Veterano",
+      "description": "Derrota a veinticinco Vaelkin salvajes esta semana.",
+      "objectives": [{ "type": "defeat", "count": 25 }],
+      "rewards": { "items": { "balsamo": 5 }, "shards": 400 }
+    }
+  ]
+}

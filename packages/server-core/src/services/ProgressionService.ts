@@ -78,6 +78,7 @@ export class ProgressionService {
     player.codex.caught[next.id] ??= new Date(this.ctx.now()).toISOString();
     store.savePlayer(player);
     store.saveCreature(c);
+    this.ctx.events.emit("creature.evolved", { playerId: player.id, speciesId: next.id });
     return { from: species.name, to: next.name, learned };
   }
 

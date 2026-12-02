@@ -7183,7 +7183,7 @@
       {
        "name": "text",
        "type": "string",
-       "value": "Cuidado: los Nubrí salvajes son tímidos pero rápidos."
+       "value": "Cuidado: los Nubr\u00ed salvajes son t\u00edmidos pero r\u00e1pidos."
       }
      ]
     },
@@ -7202,7 +7202,7 @@
       {
        "name": "text",
        "type": "string",
-       "value": "La Piedra de Resonancia vibra. Punto de viaje rápido registrado."
+       "value": "La Piedra de Resonancia vibra. Punto de viaje r\u00e1pido registrado."
       }
      ]
     }
@@ -7231,6 +7231,11 @@
      "point": true,
      "properties": [
       {
+       "name": "key",
+       "type": "string",
+       "value": "oriel"
+      },
+      {
        "name": "displayName",
        "type": "string",
        "value": "Oriel"
@@ -7248,7 +7253,7 @@
       {
        "name": "dialogue",
        "type": "string",
-       "value": "¡Por fin despiertas!|El prado al este está lleno de Vaelkin salvajes.|Si te acercas a uno, empezará un encuentro."
+       "value": "\u00a1Por fin despiertas!|El prado al este est\u00e1 lleno de Vaelkin salvajes.|Si te acercas a uno, empezar\u00e1 un encuentro."
       }
      ]
     },
@@ -7264,6 +7269,11 @@
      "visible": true,
      "point": true,
      "properties": [
+      {
+       "name": "key",
+       "type": "string",
+       "value": "mirr"
+      },
       {
        "name": "displayName",
        "type": "string",
@@ -7282,7 +7292,7 @@
       {
        "name": "dialogue",
        "type": "string",
-       "value": "¡Bienvenido a la tienda de Mirr!|Todavía estoy colocando el género. Vuelve pronto."
+       "value": "\u00a1Bienvenido a la tienda de Mirr!|Todav\u00eda estoy colocando el g\u00e9nero. Vuelve pronto."
       }
      ]
     },
@@ -7298,6 +7308,11 @@
      "visible": true,
      "point": true,
      "properties": [
+      {
+       "name": "key",
+       "type": "string",
+       "value": "nilo"
+      },
       {
        "name": "displayName",
        "type": "string",
@@ -7316,7 +7331,7 @@
       {
        "name": "dialogue",
        "type": "string",
-       "value": "¿Has visto la cueva del norte?|Dicen que dentro hay cristales que brillan."
+       "value": "\u00bfHas visto la cueva del norte?|Dicen que dentro hay cristales que brillan."
       }
      ]
     },
@@ -7332,6 +7347,11 @@
      "visible": true,
      "point": true,
      "properties": [
+      {
+       "name": "key",
+       "type": "string",
+       "value": "bera"
+      },
       {
        "name": "displayName",
        "type": "string",
@@ -7350,7 +7370,7 @@
       {
        "name": "dialogue",
        "type": "string",
-       "value": "Hoy el mar está tranquilo.|Los Nubrí juegan en la orilla al atardecer."
+       "value": "Hoy el mar est\u00e1 tranquilo.|Los Nubr\u00ed juegan en la orilla al atardecer."
       }
      ]
     }

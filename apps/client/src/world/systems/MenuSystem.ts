@@ -6,10 +6,11 @@ import type { GameSystem } from "./GameSystem";
 const MENUS: readonly { action: Action; open: keyof GameEvents; closed: keyof GameEvents }[] = [
   { action: "collection", open: "collection:open", closed: "collection:closed" },
   { action: "inventory", open: "inventory:open", closed: "inventory:closed" },
+  { action: "journal", open: "journal:open", closed: "journal:closed" },
 ];
 
 /**
- * Abre los menús (colección con C/Tab, inventario con I) solo desde la
+ * Abre los menús (colección con C/Tab, inventario con I, diario con J) solo desde la
  * exploración y devuelve el control al cerrarlos. Un único sistema para todos
  * los menús: añadir uno nuevo es añadir una entrada a MENUS.
  */

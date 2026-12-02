@@ -73,6 +73,7 @@ export class InputManager {
     if (INTERACT.includes(e.code)) this.actions.push("interact");
     else if (e.code === "Escape") this.actions.push("cancel");
     else if (e.code === "KeyI") this.actions.push("inventory");
+    else if (e.code === "KeyJ") this.actions.push("journal");
     else if (e.code === "KeyC" || e.code === "Tab") {
       e.preventDefault();
       this.actions.push("collection");

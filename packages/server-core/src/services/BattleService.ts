@@ -159,6 +159,7 @@ export class BattleService {
         const item = this.ctx.data.items.get(action.itemId);
         assert(item?.category === "heal", "INVALID_ACTION", "ese objeto no se puede usar en combate");
         this.inventory.consume(p, action.itemId, "battle_item");
+        this.ctx.events.emit("item.used", { playerId: p.id, itemId: action.itemId });
         const amount = Math.min(active.stats.hp - active.hp, Math.floor(active.stats.hp * item.healFraction));
         active.hp += amount;
         events.push({ t: "item", itemId: item.id, name: item.name, amount, hp: active.hp });
@@ -224,6 +225,7 @@ export class BattleService {
       const storedIn = this.collection.place(p.id, creature.id);
       this.codex.markCaught(p, species.id);
       delete p.failedCaptures[species.id];
+      this.ctx.events.emit("creature.captured", { playerId: p.id, speciesId: species.id, elements: species.elements, region: b.region, timeOfDay: env.timeOfDay, weather: env.weather });
       events.push({ t: "capture", success, shakes, chance, creatureId: creature.id, storedIn });
       events.push(...this.awardXp(b, p, Math.floor(xpYield(species, wild.level) * 0.5)));
       b.rngState = rng.state;
@@ -247,6 +249,8 @@ export class BattleService {
       const wild = this.ctx.store.getWild(b.wildId)!;
       events.push(...this.awardXp(b, p, xpYield(this.ctx.data.species.get(wild.speciesId)!, wild.level)));
       events.push(this.grantRewards(p, wild, rng));
+      const defeated = this.ctx.data.species.get(wild.speciesId)!;
+      this.ctx.events.emit("wild.defeated", { playerId: p.id, speciesId: defeated.id, elements: defeated.elements, region: b.region });
       for (const c of mine.creatures) if (c.participated && c.hp > 0) this.bumpBond(c.uid);
       return this.end(b, p, "won", events);
     }

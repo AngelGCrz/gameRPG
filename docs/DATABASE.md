@@ -21,6 +21,9 @@ Modelo de persistencia actual (`InMemoryStore` + snapshot en `localStorage`) y s
 | `activeBattleId` | string \| null | |
 | `pvp` | Record<`temporada:formato`, rating> | Glicko-2: `rating`, `rd`, `volatility`, `wins`, `losses` |
 | `closedSeasons` | string[] | Temporadas ya recompensadas (idempotencia) |
+| `quests` | Record<questId, `{ status, progress[], period?, acceptedAt }`> | `status`: `active`, `completed` o `claimed`; las periódicas guardan su `period` |
+| `metNpcs` | string[] | NPC con los que ha hablado (desbloquean las ofertas de secundarias) |
+| `periodic` | `{ daily, weekly }` → `{ period, ids[] }` | Diarias y semanales asignadas en el periodo actual |
 
 ### `CreatureInstance` (duradero)
 
@@ -28,7 +31,7 @@ Modelo de persistencia actual (`InMemoryStore` + snapshot en `localStorage`) y s
 
 ### `LedgerEntry` (duradero, solo se añade)
 
-`id`, `playerId`, `at`, `reason` (`new_player`, `battle_item`, `capture_seal`, `battle_reward`, `evolution`, `item_use`, `pvp_reward`, `season_reward`, `tournament_reward`) y `changes[]` (`item` + `delta` o `currency` + `delta`). La retención en desarrollo está en `progression.json → inventory.ledgerRetention`.
+`id`, `playerId`, `at`, `reason` (`new_player`, `battle_item`, `capture_seal`, `battle_reward`, `evolution`, `item_use`, `pvp_reward`, `season_reward`, `tournament_reward`, `quest_reward`) y `changes[]` (`item` + `delta` o `currency` + `delta`). La retención en desarrollo está en `progression.json → inventory.ledgerRetention`.
 
 ### Efímeros (memoria; Redis en producción)
 
@@ -58,5 +61,8 @@ Modelo de persistencia actual (`InMemoryStore` + snapshot en `localStorage`) y s
 | `pvp_matches` + `pvp_match_logs` | Resultado y registro de `PvpMatch` | Retención: 30 días salvo clasificatorias |
 | `tournaments`, `tournament_entrants`, `tournament_matches` | `Tournament` | |
 | `player_titles` | `titles` | |
+| `quest_progress` | `quests` | PK (`player_id`, `quest_id`, `period_key`); `period_key` = `''` para principales y secundarias |
+| `player_npcs_met` | `metNpcs` | PK (`player_id`, `npc_key`) |
+| `player_periodic_quests` | `periodic` | PK (`player_id`, `kind`, `period_key`) |
 
 `InventoryService.apply` se convertirá en una única transacción: `SELECT … FOR UPDATE` sobre `inventory_stacks` y `wallets` en orden fijo, validación, actualización e inserción en `ledger_entries`.

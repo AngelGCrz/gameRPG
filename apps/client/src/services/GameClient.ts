@@ -5,6 +5,7 @@ import type {
   CollectionView,
   EnvironmentView,
   InventoryView,
+  QuestLogView,
   PlayerBattleAction,
   PlayerView,
   WildDescriptor,
@@ -41,6 +42,11 @@ export class GameClient {
   evolve = (creatureId: string, to: string, region: string) => this.conn.request("creature.evolve", { creatureId, to, region });
   choosePath = (creatureId: string, pathId: string) => this.conn.request("creature.choosePath", { creatureId, pathId });
   codex = (): Promise<CodexView> => this.conn.request("codex.get", {});
+  questLog = (): Promise<QuestLogView> => this.conn.request("quest.log", {});
+  acceptQuest = (questId: string) => this.conn.request("quest.accept", { questId });
+  claimQuest = (questId: string) => this.conn.request("quest.claim", { questId });
+  questTalk = (npc: string) => this.conn.request("quest.talk", { npc });
+  questVisit = (region: string) => this.conn.request("quest.visit", { region });
   inventory = (): Promise<InventoryView> => this.conn.request("inventory.get", {});
   useItem = (itemId: string, creatureId: string) => this.conn.request("inventory.use", { itemId, creatureId });
   debugEnvironment = (env: { timeOfDay?: TimeOfDay; weather?: Weather }) => this.conn.request("debug.setEnvironment", env);

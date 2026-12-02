@@ -14,7 +14,7 @@ npm install
 npm run dev          # http://localhost:5173
 ```
 
-Controles: **WASD / flechas** mover · **Shift** correr · **E / Espacio / Enter** interactuar · **C / Tab** colección · **I** inventario · **rueda o + / −** zoom · **F3** capa de depuración · **Esc** cerrar. En combate: **1–5** opciones del menú, **Espacio** en la Sintonía.
+Controles: **WASD / flechas** mover · **Shift** correr · **E / Espacio / Enter** interactuar · **C / Tab** colección · **I** inventario · **J** misiones · **rueda o + / −** zoom · **F3** capa de depuración · **Esc** cerrar. En combate: **1–5** opciones del menú, **Espacio** en la Sintonía.
 
 Parámetros de URL útiles:
 

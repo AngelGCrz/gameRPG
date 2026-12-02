@@ -20,7 +20,8 @@ export type LedgerReason =
   | "item_use"
   | "pvp_reward"
   | "season_reward"
-  | "tournament_reward";
+  | "tournament_reward"
+  | "quest_reward";
 
 export interface ApplyOptions {
   /**
@@ -132,6 +133,7 @@ export class InventoryService {
     const healed = Math.min(maxHp - c.hp, Math.max(1, Math.floor(maxHp * def.healFraction)));
     c.hp += healed;
     this.ctx.store.saveCreature(c);
+    this.ctx.events.emit("item.used", { playerId: p.id, itemId });
     return { healed, hp: c.hp, maxHp };
   }
 

@@ -60,6 +60,9 @@ try {
     await page.waitForTimeout(120);
   }
   check("el diálogo se cierra", (await state()).mode === "explore");
+  await page.waitForFunction(() => /Captura un Vaelkin/.test(document.querySelector(".quest-tracker")?.textContent ?? ""), null, { timeout: 5000 }).catch(() => undefined);
+  const tracker = (await page.locator(".quest-tracker").textContent()) ?? "";
+  check("hablar con Oriel avanza la misión principal (seguimiento en el HUD)", tracker.includes("Primeros pasos") && tracker.includes("Captura un Vaelkin"), tracker);
 
   await teleport(11, 23.5);
   await hold(["ArrowLeft"], 600);
@@ -138,6 +141,15 @@ try {
   await page.keyboard.press("Escape");
   await page.waitForTimeout(200);
   check("Esc cierra el inventario", (await state()).mode === "explore");
+
+  await page.keyboard.press("KeyJ");
+  await page.waitForSelector(".journal:not(.hidden) .quest-card", { timeout: 5000 });
+  const journal = (await page.locator(".journal").textContent()) ?? "";
+  check("J abre el diario con la misión principal y su progreso", (await state()).mode === "menu" && journal.includes("Primeros pasos") && journal.includes("✔ Habla con Oriel"));
+  check("el diario muestra las diarias y semanales del periodo", (await page.locator(".quest-card.daily").count()) === 3 && (await page.locator(".quest-card.weekly").count()) === 2);
+  await page.keyboard.press("Escape");
+  await page.waitForTimeout(200);
+  check("Esc cierra el diario", (await state()).mode === "explore");
 
   const envBefore = (await page.locator(".hud-env").textContent()) ?? "";
   await page.keyboard.press("KeyN");

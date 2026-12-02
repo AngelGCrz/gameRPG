@@ -57,6 +57,7 @@ export class InteractionSystem implements GameSystem {
           npc.talking = true;
           face(world.player, world, npc.x, npc.y);
           bus.emit("dialogue:open", { speaker: npc.def.displayName, lines: npc.def.dialogue, sourceId: npc.id });
+          bus.emit("npc:talked", { key: npc.def.key });
         },
       });
     }

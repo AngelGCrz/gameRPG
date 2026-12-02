@@ -28,6 +28,8 @@ export interface InteractiveDef {
 
 export interface NpcDef {
   readonly id: string;
+  /** Clave estable (propiedad `key` en Tiled) usada por misiones y servidor. */
+  readonly key: string;
   readonly displayName: string;
   readonly x: number;
   readonly y: number;
@@ -122,7 +124,7 @@ export function readMapContent(map: MapData): MapContent {
         break;
       case "npc":
         npcs.push({
-          id: id(o), displayName: str(o, "displayName", o.name || "NPC"), x: o.x, y: o.y,
+          id: id(o), key: str(o, "key", (o.name || "npc").toLowerCase()), displayName: str(o, "displayName", o.name || "NPC"), x: o.x, y: o.y,
           look: str(o, "look", "villager"), wanderRadius: num(o, "wanderRadius", 0),
           dialogue: str(o, "dialogue", "…").split("|").map((s) => s.trim()).filter(Boolean),
         });

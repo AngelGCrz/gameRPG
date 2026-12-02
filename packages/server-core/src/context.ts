@@ -1,6 +1,7 @@
 import type { Rng } from "@aetherbound/game-core";
 import type { GameData } from "@aetherbound/game-data";
 import { GameError, assert } from "./errors.js";
+import type { DomainEventBus } from "./events.js";
 import type { IdGenerator } from "./ids.js";
 import type { CreatureFactory } from "./services/CreatureFactory.js";
 import type { EnvironmentService } from "./services/EnvironmentService.js";
@@ -15,6 +16,8 @@ export interface ServerContext {
   readonly rng: Rng;
   readonly ids: IdGenerator;
   readonly now: () => number;
+  /** Hechos de dominio (capturas, victorias…) para sistemas que reaccionan, como las misiones. */
+  readonly events: DomainEventBus;
 }
 
 export function requirePlayer(ctx: ServerContext, playerId: string): PlayerRecord {

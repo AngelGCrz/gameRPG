@@ -110,7 +110,7 @@ Se clasifican por **Class** (campo `type`/`class`), no por el nombre de la capa:
 | `cave_entrance` | rectángulo | — | Bloquea la huella |
 | `sign` | punto | `text` (admite saltos de línea) | Interactuable, bloquea |
 | `resonance_stone` | punto | `text` | Interactuable, bloquea |
-| `npc` | punto | `displayName`, `look` (`mentor`, `merchant`, `kid`, `fisher`, `guard`, `villager`), `wanderRadius` (tiles), `dialogue` (líneas separadas por `\|`) | Deambula y habla |
+| `npc` | punto | `key` (clave estable para misiones; debe coincidir con `quests.json → npcs`), `displayName`, `look` (`mentor`, `merchant`, `kid`, `fisher`, `guard`, `villager`), `wanderRadius` (tiles), `dialogue` (líneas separadas por `\|`) | Deambula y habla |
 | `creature_zone` | rectángulo | `table` (tabla de `packages/game-data/data/encounters.json`), `max`, `respawnSeconds` | Zona de aparición: qué aparece lo decide el servidor (ver [criaturas.md](criaturas.md)) |
 | `transition` | rectángulo | `targetMap`, `targetSpawn` | Cambia de mapa al entrar |
 | `player_spawn` | punto | nombre del objeto = nombre del punto | `default` es obligatorio |

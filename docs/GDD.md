@@ -34,6 +34,7 @@ RPG online de captura y colección de criaturas (Vaelkin) en un mundo abierto 2D
 - **Contenido de combate**: 30 habilidades, 11 pasivas y 7 combos.
 - **Objetos**: 4 sellos, curación y Piedra Lunar.
 - **PvP**: formatos clasificatorio, casual y duelo libre; 2 temporadas definidas.
+- **Misiones**: 3 principales (Primeros pasos → Ecos en la cueva → El canto del cristal), 4 secundarias de NPC, una reserva de 4 diarias (se asignan 3) y 2 semanales.
 
 ## Estado por sistema del GDD
 
@@ -46,7 +47,7 @@ RPG online de captura y colección de criaturas (Vaelkin) en un mundo abierto 2D
 | Inventario y monedas | Hecho | [GAME_SYSTEMS.md](GAME_SYSTEMS.md#inventario) |
 | PvP (duelos, clasificatorio, temporadas, torneos) | Solo servidor | [combate.md](combate.md) |
 | Ciclo día/noche y clima | Hecho (efecto visual por tinte) | [criaturas.md](criaturas.md) |
-| Misiones | Pendiente | [ROADMAP.md](ROADMAP.md) |
+| Misiones (principales, secundarias, diarias, semanales) | Hecho; las secretas están pendientes | [GAME_SYSTEMS.md](GAME_SYSTEMS.md#misiones) |
 | Refugio, cría, fabricación, mercado | Pendiente | — |
 | Social, gremios, intercambio | Pendiente | — |
 

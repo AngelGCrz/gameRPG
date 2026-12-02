@@ -29,6 +29,7 @@ import itemsJson from "../data/items.json";
 import naturesJson from "../data/natures.json";
 import pathsJson from "../data/paths.json";
 import progressionJson from "../data/progression.json";
+import questsJson from "../data/quests.json";
 import raritiesJson from "../data/rarities.json";
 import speciesJson from "../data/species.json";
 
@@ -123,6 +124,36 @@ export interface PvpConfig {
   readonly tournament: { readonly winPoints: number; readonly lossPoints: number; readonly byePoints: number; readonly rewards: readonly { readonly place: number; readonly glory: number }[] };
 }
 
+export type QuestObjective =
+  | { readonly type: "capture"; readonly count: number; readonly species?: readonly string[]; readonly elements?: readonly string[]; readonly conditions?: WorldConditions }
+  | { readonly type: "defeat"; readonly count: number; readonly species?: readonly string[]; readonly elements?: readonly string[]; readonly region?: string }
+  | { readonly type: "talk"; readonly npc: string }
+  | { readonly type: "visit"; readonly region: string }
+  | { readonly type: "evolve"; readonly count: number; readonly species?: readonly string[] }
+  | { readonly type: "useItem"; readonly item: string; readonly count: number };
+
+export interface QuestDef {
+  readonly id: string;
+  readonly type: "main" | "side" | "daily" | "weekly";
+  readonly title: string;
+  readonly description: string;
+  /** NPC que la ofrece (clave de `npcs`). Las secundarias aparecen tras hablar con él. */
+  readonly giver?: string;
+  /** Misiones que deben estar completadas antes. */
+  readonly requires?: readonly string[];
+  readonly objectives: readonly QuestObjective[];
+  readonly rewards: { readonly items?: Readonly<Record<string, number>>; readonly shards?: number };
+}
+
+export interface QuestConfig {
+  /** Cuántas diarias/semanales de la reserva recibe cada jugador por periodo. */
+  readonly dailyCount: number;
+  readonly weeklyCount: number;
+  /** NPC que participan en misiones: clave estable (propiedad `key` en Tiled) → nombre y región. */
+  readonly npcs: Readonly<Record<string, { readonly name: string; readonly region: string }>>;
+  readonly quests: readonly QuestDef[];
+}
+
 export interface RawGameData {
   readonly elements: { readonly rules: ElementRules; readonly elements: readonly ElementDef[] };
   readonly rarities: readonly RarityDef[];
@@ -139,6 +170,7 @@ export interface RawGameData {
   readonly synergies: readonly SynergyDef[];
   readonly rewards: RewardsConfig;
   readonly pvp: PvpConfig;
+  readonly quests: QuestConfig;
 }
 
 /** Registro inmutable e indexado de todos los datos de diseño, ya validados. */
@@ -159,6 +191,8 @@ export interface GameData {
   readonly synergies: readonly SynergyDef[];
   readonly rewards: RewardsConfig;
   readonly pvp: PvpConfig;
+  readonly quests: QuestConfig;
+  readonly questsById: ReadonlyMap<string, QuestDef>;
   /** Especie previa de cada especie evolucionada (para el Códice y la cadena evolutiva). */
   readonly preEvolution: ReadonlyMap<string, string>;
 }
@@ -318,6 +352,52 @@ export function buildGameData(raw: RawGameData): GameData {
 
   if (!(prog.inventory.maxStack >= 1)) p.push("progresión: inventory.maxStack debe ser ≥ 1");
   for (const [id, n] of Object.entries(prog.newPlayer.items)) if (n > prog.inventory.maxStack) p.push(`progresión: el objeto inicial "${id}" supera maxStack`);
+  const questsById = indexById(raw.quests.quests, "quests", p);
+  const regions = new Set(Object.keys(raw.environment.regions));
+  for (const [key, npc] of Object.entries(raw.quests.npcs)) if (!regions.has(npc.region)) p.push(`misiones: el NPC "${key}" está en una región inexistente`);
+  for (const q of questsById.values()) {
+    const w = `misión ${q.id}`;
+    if (!q.title || q.objectives.length === 0) p.push(`${w}: necesita título y al menos un objetivo`);
+    if (q.giver && !raw.quests.npcs[q.giver]) p.push(`${w}: NPC "${q.giver}" no registrado en quests.npcs`);
+    if ((q.type === "daily" || q.type === "weekly") && (q.requires?.length || q.giver)) p.push(`${w}: las diarias/semanales no tienen requisitos ni NPC`);
+    for (const r of q.requires ?? []) {
+      const req = questsById.get(r);
+      if (!req) p.push(`${w}: requiere "${r}", que no existe`);
+      else if (req.type === "daily" || req.type === "weekly") p.push(`${w}: no puede requerir una misión periódica`);
+    }
+    for (const o of q.objectives) {
+      if ("count" in o && !(Number.isInteger(o.count) && o.count >= 1)) p.push(`${w}: cantidad de objetivo inválida`);
+      if ("species" in o) o.species?.forEach((sp) => species.has(sp) || p.push(`${w}: especie "${sp}" no existe`));
+      if ("elements" in o) o.elements?.forEach((e) => elements.has(e) || p.push(`${w}: elemento "${e}" no existe`));
+      if (o.type === "capture") checkConditions(w, o.conditions);
+      if ((o.type === "defeat" && o.region && !regions.has(o.region)) || (o.type === "visit" && !regions.has(o.region))) p.push(`${w}: región inexistente`);
+      if (o.type === "talk" && !raw.quests.npcs[o.npc]) p.push(`${w}: NPC "${o.npc}" no registrado`);
+      if (o.type === "useItem" && !items.has(o.item)) p.push(`${w}: objeto "${o.item}" no existe`);
+    }
+    for (const [item, n] of Object.entries(q.rewards.items ?? {})) if (!items.has(item) || !(n >= 1)) p.push(`${w}: recompensa "${item}" inválida`);
+    if ((q.rewards.shards ?? 0) < 0) p.push(`${w}: recompensa de Esquirlas negativa`);
+  }
+  // Ciclos de requisitos.
+  const visiting = new Set<string>();
+  const done = new Set<string>();
+  const visit = (id: string): void => {
+    if (done.has(id)) return;
+    if (visiting.has(id)) {
+      p.push(`misiones: ciclo de requisitos en "${id}"`);
+      return;
+    }
+    visiting.add(id);
+    questsById.get(id)?.requires?.forEach(visit);
+    visiting.delete(id);
+    done.add(id);
+  };
+  questsById.forEach((_, id) => visit(id));
+  for (const t of ["daily", "weekly"] as const) {
+    const pool = [...questsById.values()].filter((q) => q.type === t).length;
+    const want = t === "daily" ? raw.quests.dailyCount : raw.quests.weeklyCount;
+    if (pool < want) p.push(`misiones: la reserva de ${t} (${pool}) es menor que las que se asignan (${want})`);
+  }
+
   prog.newPlayer.starters.forEach((s) => species.has(s) || p.push(`progresión: inicial "${s}" no existe`));
   Object.keys(prog.newPlayer.items).forEach((i) => items.has(i) || p.push(`progresión: objeto inicial "${i}" no existe`));
 
@@ -326,6 +406,7 @@ export function buildGameData(raw: RawGameData): GameData {
     elements, elementRules: raw.elements.rules, rarities, natures, abilities, species, paths, items,
     progression: prog, encounters: raw.encounters, environment: env, preEvolution,
     combat: raw.combat, passives, synergies: [...synergies.values()], rewards: raw.rewards, pvp: raw.pvp,
+    quests: raw.quests, questsById,
   };
 }
 
@@ -346,6 +427,7 @@ export const rawGameData = {
   synergies: synergiesJson,
   rewards: rewardsJson,
   pvp: pvpJson,
+  quests: questsJson,
 } as unknown as RawGameData;
 
 let cached: GameData | null = null;

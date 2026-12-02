@@ -781,7 +781,7 @@
    "objects": [
     {
      "id": 7,
-     "name": "Inscripción",
+     "name": "Inscripci\u00f3n",
      "type": "sign",
      "x": 288,
      "y": 480,
@@ -794,7 +794,7 @@
       {
        "name": "text",
        "type": "string",
-       "value": "Una inscripción antigua: «Donde canta el cristal, despierta el eco»."
+       "value": "Una inscripci\u00f3n antigua: \u00abDonde canta el cristal, despierta el eco\u00bb."
       }
      ]
     }
@@ -823,6 +823,11 @@
      "point": true,
      "properties": [
       {
+       "name": "key",
+       "type": "string",
+       "value": "doran"
+      },
+      {
        "name": "displayName",
        "type": "string",
        "value": "Doran"
@@ -840,7 +845,7 @@
       {
        "name": "dialogue",
        "type": "string",
-       "value": "La Custodia vigila esta cueva.|Los Tallux de aquí son más tercos que los del prado."
+       "value": "La Custodia vigila esta cueva.|Los Tallux de aqu\u00ed son m\u00e1s tercos que los del prado."
       }
      ]
     }
@@ -858,7 +863,7 @@
    "objects": [
     {
      "id": 9,
-     "name": "Galería",
+     "name": "Galer\u00eda",
      "type": "creature_zone",
      "x": 96,
      "y": 192,

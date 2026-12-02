@@ -305,3 +305,37 @@ table.stats td, table.stats th { padding: 3px 6px; border-bottom: 1px solid #eee
 .inv-target-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
 .inv-target-grid .col-card:disabled { opacity: 0.5; cursor: not-allowed; }
 @media (max-width: 760px) { .inventory { inset: 4vh 3vw; } }
+
+/* ---------- misiones ---------- */
+.quest-tracker { position: absolute; top: 52px; left: 14px; width: min(300px, 70vw); display: grid; gap: 6px; transition: opacity 0.2s; }
+.quest-tracker.dimmed { opacity: 0.25; }
+.tracked { padding: 6px 10px; border-radius: 8px; background: rgba(29, 29, 40, 0.72); border-left: 4px solid #9e9e9e; }
+.tracked.main { border-left-color: #f4d03f; }
+.tracked.side { border-left-color: #42a5f5; }
+.tracked.daily, .tracked.weekly { border-left-color: #66bb6a; }
+.tracked.ready { box-shadow: 0 0 0 2px #76ff03 inset; }
+.tracked-title { font-weight: 800; font-size: 13px; }
+.tracked-objective { font-size: 12px; opacity: 0.85; }
+.journal {
+  position: absolute; inset: 6vh 14vw; pointer-events: auto; display: flex; flex-direction: column;
+  background: #f6f1e7; color: var(--ink); border: 3px solid var(--ink); border-radius: 14px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+.journal-list { flex: 1; overflow-y: auto; padding: 12px; display: grid; gap: 10px; align-content: start; }
+.quest-card { background: #fff; border: 2px solid #e6dcc8; border-radius: 10px; padding: 10px 14px; }
+.quest-card.completed { border-color: #66bb6a; }
+.quest-head { display: flex; align-items: center; gap: 8px; }
+.quest-type { font-size: 10px; font-weight: 900; text-transform: uppercase; padding: 1px 6px; border-radius: 4px; color: #fff; background: #9e9e9e; }
+.quest-type.main { background: #b7950b; }
+.quest-type.side { background: #1e88e5; }
+.quest-type.daily, .quest-type.weekly { background: #2e7d32; }
+.quest-desc { margin: 6px 0; font-size: 14px; }
+.quest-objectives { margin: 4px 0; padding-left: 18px; font-size: 14px; }
+.quest-objectives li.done { color: #2e7d32; }
+.quest-objectives .bar { max-width: 200px; }
+.bar.quest .bar-fill { background: #42a5f5; }
+.quest-rewards { font-size: 13px; font-weight: 700; color: #6d4c41; margin: 4px 0 8px; }
+.quest-offer { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(8, 12, 20, 0.55); pointer-events: auto; }
+.quest-offer-box { width: min(480px, calc(100% - 32px)); background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: 4px 18px 4px 18px; padding: 16px 20px; box-shadow: 6px 6px 0 rgba(0,0,0,0.35); }
+.quest-offer-box h3 { margin: 4px 0; }
+.quest-offer-giver { font-size: 12px; font-weight: 800; color: #1e88e5; text-transform: uppercase; }
+@media (max-width: 760px) { .journal { inset: 4vh 3vw; } }

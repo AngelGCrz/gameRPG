@@ -100,7 +100,7 @@ export class WorldScene {
       this.current = this.build(map, textures, spawnName, previous?.world.player.facing);
       deps.actions.clear();
       this.loop.reset();
-      deps.bus.emit("map:loaded", { key: map.key, displayName: map.displayName });
+      deps.bus.emit("map:loaded", { key: map.key, displayName: map.displayName, region: map.region });
       await deps.ui.fade(false);
       // El control vuelve al jugador solo cuando la escena está lista y visible.
       deps.mode.set("explore");
@@ -153,6 +153,7 @@ export class WorldScene {
           mode: this.deps.mode.mode,
           map: this.current?.map.key ?? null,
           player: w ? { x: w.player.x, y: w.player.y, facing: w.player.facing } : null,
+          npcs: w ? [...w.npcs.values()].map((n) => ({ key: n.def.key, x: n.x, y: n.y })) : [],
           creatures: w ? [...w.creatures.values()].map((c) => ({ id: c.id, species: c.species.id, level: c.level, variant: c.variant, x: c.x, y: c.y })) : [],
         };
       },

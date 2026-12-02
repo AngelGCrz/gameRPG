@@ -20,29 +20,32 @@ Orden de desarrollo incremental acordado. Regla: no se empieza un bloque nuevo s
 | 12 | Colección | Hecho | Equipo, almacén, filtros, Códice |
 | 13 | Combate PvE | Hecho | Pasivas, combos, interfaz anime |
 | 14 | Experiencia y evolución | Hecho | Sendas; Reliquias pendientes |
-| 15 | Misiones | **Siguiente** | Ver propuesta |
-| 16 | Backend (NestJS, PostgreSQL, Redis) | Pendiente | Interfaces `Store` y `ServerConnection` listas |
+| 15 | **Misiones** | **Hecho (2026-12-01)** | Principales, secundarias de NPC, diarias y semanales; eventos de dominio |
+| 16 | Backend (NestJS, PostgreSQL, Redis) | **Siguiente** | Interfaces `Store` y `ServerConnection` listas |
 | 17 | Multijugador (zonas, sincronización) | Pendiente | Depende de 16 |
 | 18 | PvP | Servidor hecho | Falta la pantalla de cliente y las notificaciones en tiempo real (depende de 16) |
 | 19 | Sistemas sociales | Pendiente | Amigos, chat, gremios, intercambio |
 
-## Siguiente bloque propuesto: 15 · Misiones
+## Siguiente bloque propuesto: 16 · Backend
 
-**Por qué ahora:** es el último sistema de juego de un solo jugador que falta para cerrar el bucle del vertical slice (objetivos, recompensas, progresión narrativa), y no depende del backend.
+**Por qué ahora:** los sistemas de un solo jugador del vertical slice están completos. Lo que queda (multijugador, pantalla de PvP, social) y los puntos de confianza pendientes (`quest.talk`, `quest.visit`, la Sintonía, la curación en la Piedra de Resonancia) necesitan un servidor real. `server-core` ya no depende del navegador, así que el paso es sobre todo de infraestructura.
 
-**Alcance propuesto:**
-1. `data/quests.json`: misiones principales, secundarias, diarias y semanales, con objetivos tipados (capturar especie, vencer N, hablar con un NPC, visitar una zona, usar un objeto…), requisitos y recompensas.
-2. `QuestService` en el servidor: progreso por **eventos de dominio** (combate terminado, captura, diálogo…). Las recompensas se entregan a través de `InventoryService` (nuevo motivo `quest_reward`). Reinicio de diarias y semanales con `period_key`.
-3. Bus de eventos de dominio en el servidor, para que los servicios no se llamen entre sí.
-4. Cliente: diario de misiones (tecla J), seguimiento en el HUD y NPC que dan y completan misiones (propiedad `quest` en Tiled).
-5. Pruebas del servidor, validación de datos, e2e y documentación.
+**Alcance propuesto (dividido en dos entregas para no mezclar riesgos):**
+
+- **16a. Servidor de juego:**
+  1. `apps/server` con NestJS: gateway WebSocket con el sobre `{ t, id, d }`, autenticación (registro, login con argon2id, tokens y ticket de WebSocket) y `GameServer.tick` cada segundo.
+  2. `SocketConnection` en el cliente (misma interfaz `ServerConnection`), con reconexión. `InProcessServer` se conserva para desarrollo sin conexión.
+  3. Notificaciones del servidor (misión completada, partida encontrada) en lugar de la consulta periódica.
+- **16b. Persistencia:**
+  4. `PostgresStore` (Drizzle) según [DATABASE.md](DATABASE.md), con migraciones. `InventoryService.apply` como transacción con `SELECT … FOR UPDATE`.
+  5. Redis para salvajes, combates y colas.
+  6. Pruebas de integración con Testcontainers y la misma batería de pruebas de servicios ejecutada contra `PostgresStore`.
 
 ## Deuda técnica y riesgos
 
 | Riesgo | Impacto | Acción propuesta |
 | --- | --- | --- |
-| El proyecto no está bajo control de versiones | Alto | Inicializar git (decisión del equipo) |
-| Servidor en el navegador (manipulable) | Alto en producción, nulo en desarrollo | Bloque 16 |
+| Servidor en el navegador (manipulable), incluidos `quest.talk` y `quest.visit` | Alto en producción, nulo en desarrollo | Bloque 16 |
 | Sin pantalla de PvP | Medio | Tras el bloque 16 (necesita notificaciones en tiempo real) |
 | Balance: Brotín, Nocthel y Fulgurath fuera de rango | Bajo | Decisiones de diseño anotadas en [combate.md](combate.md#recomendaciones-pendientes-decisiones-de-diseño) |
 | Sin controles táctiles, audio ni muros altos | Medio | Bloques transversales posteriores |

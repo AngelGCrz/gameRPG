@@ -3,6 +3,7 @@ import type { GameData } from "@aetherbound/game-data";
 import type { ServerContext } from "./context.js";
 import { requirePlayer } from "./context.js";
 import { GameError, assert } from "./errors.js";
+import { DomainEventBus } from "./events.js";
 import { randomIds, type IdGenerator } from "./ids.js";
 import type { PlayerView, RequestType, Response } from "./protocol.js";
 import { BattleService, type PlayerBattleAction } from "./services/BattleService.js";
@@ -13,6 +14,7 @@ import { EncounterService } from "./services/EncounterService.js";
 import { EnvironmentService } from "./services/EnvironmentService.js";
 import { InventoryService } from "./services/InventoryService.js";
 import { ProgressionService } from "./services/ProgressionService.js";
+import { QuestService } from "./services/QuestService.js";
 import { ChallengeService } from "./pvp/ChallengeService.js";
 import { MatchmakingService } from "./pvp/MatchmakingService.js";
 import { PvpService, type PvpMatch, type PvpPlayerAction } from "./pvp/PvpService.js";
@@ -47,6 +49,7 @@ export class GameServer {
   readonly progression: ProgressionService;
   readonly codex: CodexService;
   readonly inventory: InventoryService;
+  readonly quests: QuestService;
   readonly pvp: PvpService;
   readonly ranking: RankingService;
   readonly matchmaking: MatchmakingService;
@@ -65,10 +68,12 @@ export class GameServer {
       rng: new Rng(opts.seed ?? Math.floor(Math.random() * 2 ** 32)),
       env: new EnvironmentService(opts.data.environment, now),
       factory: new CreatureFactory(opts.data, ids, now),
+      events: new DomainEventBus(),
     };
     this.allowDebug = opts.allowDebug ?? false;
     this.codex = new CodexService(this.ctx);
     this.inventory = new InventoryService(this.ctx);
+    this.quests = new QuestService(this.ctx, this.inventory);
     this.progression = new ProgressionService(this.ctx, this.inventory);
     this.collection = new CollectionService(this.ctx);
     this.encounters = new EncounterService(this.ctx);
@@ -183,6 +188,17 @@ export class GameServer {
         return { ok: true };
       case "codex.get":
         return this.codex.view(playerId);
+      case "quest.log":
+        return this.quests.log(playerId);
+      case "quest.accept":
+        return this.quests.accept(playerId, v.str(o, "questId"));
+      case "quest.claim":
+        return this.quests.claim(playerId, v.str(o, "questId"));
+      case "quest.talk":
+        return this.quests.talk(playerId, v.str(o, "npc", 40));
+      case "quest.visit":
+        this.quests.visit(playerId, v.str(o, "region", 40));
+        return { ok: true };
       case "inventory.get":
         return this.inventory.view(playerId);
       case "inventory.use":

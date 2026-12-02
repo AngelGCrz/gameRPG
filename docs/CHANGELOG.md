@@ -4,6 +4,21 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/). F
 
 ## [Sin publicar]
 
+### 2026-12-01 · Misiones (bloque 15)
+
+**Añadido**
+- `quests.json`: 3 misiones principales encadenadas, 4 secundarias de NPC, reserva de 4 diarias (se asignan 3 por día) y 2 semanales. Seis tipos de objetivo: capturar, derrotar, hablar, visitar, evolucionar y usar un objeto.
+- Bus de **eventos de dominio** en el servidor (`events.ts`). Combate, progresión e inventario publican hechos sin conocer a quien los escucha.
+- `QuestService`: activación de principales, ofertas tras hablar con el NPC, periodos diarios (UTC) y semanales (ISO-8601) deterministas por jugador, progreso por eventos y recompensas por `InventoryService` (`quest_reward`).
+- Peticiones `quest.log`, `quest.accept`, `quest.claim`, `quest.talk` y `quest.visit`.
+- Cliente: `QuestController`, seguimiento en el HUD, diario (tecla J) y pantalla de oferta de misión.
+- Propiedad `key` en los NPC de Tiled (añadida a los mapas existentes sin regenerarlos) y prueba de integridad NPC ↔ mapas.
+- Posiciones de los NPC en la API de depuración (`?debug`) para las pruebas e2e.
+
+**Cambiado**
+- `MenuSystem` gestiona también el diario.
+- El evento `map:loaded` incluye la región.
+
 ### 2026-12-01 · Inventario (bloque 11) y documentación de control
 
 **Añadido**
