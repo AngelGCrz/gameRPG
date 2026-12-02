@@ -1,0 +1,8 @@
+[
+  { "id": "common",    "name": "Común",       "color": "#9e9e9e", "catchBase": 0.55, "sortOrder": 0 },
+  { "id": "uncommon",  "name": "Poco común",  "color": "#4caf50", "catchBase": 0.4,  "sortOrder": 1 },
+  { "id": "rare",      "name": "Rara",        "color": "#2196f3", "catchBase": 0.28, "sortOrder": 2 },
+  { "id": "epic",      "name": "Épica",       "color": "#9c27b0", "catchBase": 0.18, "sortOrder": 3 },
+  { "id": "mythic",    "name": "Mítica",      "color": "#ff9800", "catchBase": 0.1,  "sortOrder": 4 },
+  { "id": "legendary", "name": "Legendaria",  "color": "#f44336", "catchBase": 0.03, "sortOrder": 5 }
+]

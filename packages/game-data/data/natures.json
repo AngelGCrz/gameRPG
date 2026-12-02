@@ -1,0 +1,14 @@
+[
+  { "id": "firme",   "name": "Firme",   "up": "atk", "down": "pow" },
+  { "id": "osada",   "name": "Osada",   "up": "def", "down": "atk" },
+  { "id": "modesta", "name": "Modesta", "up": "pow", "down": "atk" },
+  { "id": "serena",  "name": "Serena",  "up": "res", "down": "atk" },
+  { "id": "activa",  "name": "Activa",  "up": "spd", "down": "def" },
+  { "id": "hurana",  "name": "Huraña",  "up": "atk", "down": "def" },
+  { "id": "placida", "name": "Plácida", "up": "def", "down": "spd" },
+  { "id": "calmada", "name": "Calmada", "up": "res", "down": "spd" },
+  { "id": "alegre",  "name": "Alegre",  "up": "spd", "down": "pow" },
+  { "id": "audaz",   "name": "Audaz",   "up": "pow", "down": "res" },
+  { "id": "seria",   "name": "Seria",   "up": null,  "down": null },
+  { "id": "docil",   "name": "Dócil",   "up": null,  "down": null }
+]

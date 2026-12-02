@@ -1,0 +1,9 @@
+[
+  { "id": "electrocucion",     "name": "Electrocución",     "description": "Marea → Volt: +30 % de daño y 30 % de parálisis.", "first": "marea",    "second": "volt",     "effect": { "damageMultiplier": 1.3, "status": { "status": "paralysis", "chance": 0.3 } } },
+  { "id": "torbellino-igneo",  "name": "Torbellino Ígneo",  "description": "Viento → Ígneo: +30 % de daño y 20 % de quemadura.", "first": "viento",   "second": "igneo",    "effect": { "damageMultiplier": 1.3, "status": { "status": "burn", "chance": 0.2 } } },
+  { "id": "fractura",          "name": "Fractura",          "description": "Escarcha → Roca: ignora el 30 % de la defensa.", "first": "escarcha", "second": "roca",     "effect": { "defenseMultiplier": 0.7 } },
+  { "id": "florecimiento",     "name": "Florecimiento",     "description": "Marea → Flora: el atacante recupera el 10 % de su vida.", "first": "marea",    "second": "flora",    "effect": { "healFraction": 0.1 } },
+  { "id": "eclipse",           "name": "Eclipse",           "description": "Umbra → Lumen: elimina todas las mejoras del rival.", "first": "umbra",    "second": "lumen",    "effect": { "clearFoeBuffs": true, "damageMultiplier": 1.1 } },
+  { "id": "vapor",             "name": "Vapor",             "description": "Ígneo → Marea: +20 % de daño y baja la Precisión del rival.", "first": "igneo",    "second": "marea",    "effect": { "damageMultiplier": 1.2, "foeStat": { "stat": "acc", "stages": -1 } } },
+  { "id": "tormenta-glacial",  "name": "Tormenta Glacial",  "description": "Viento → Escarcha: +25 % de daño y baja la Velocidad del rival.", "first": "viento",   "second": "escarcha", "effect": { "damageMultiplier": 1.25, "foeStat": { "stat": "spd", "stages": -1 } } }
+]

@@ -1,0 +1,35 @@
+{
+  "global": { "prismaChance": 0.004, "alphaLevelBonus": 3, "alphaMinPotential": 3, "alphaBoostedStats": 3 },
+  "tables": {
+    "brezal-prado": {
+      "entries": [
+        { "species": "zumbit", "weight": 35, "levels": [3, 6] },
+        { "species": "tallux", "weight": 30, "levels": [3, 6] },
+        { "species": "brotin", "weight": 30, "levels": [3, 6], "conditions": { "timeOfDay": ["dawn", "day", "dusk"] } },
+        { "species": "chispel", "weight": 15, "levels": [4, 7], "conditions": { "timeOfDay": ["day"], "weather": ["clear", "heat"] } },
+        { "species": "nocthel", "weight": 25, "levels": [5, 8], "conditions": { "timeOfDay": ["night"] } },
+        { "species": "zumbit", "weight": 30, "levels": [6, 9], "conditions": { "weather": ["storm"] } }
+      ],
+      "special": [
+        { "species": "tallux", "chance": 0.03, "levels": [8, 10], "variant": "alpha" },
+        { "species": "nocthel", "chance": 0.05, "levels": [9, 11], "variant": "alpha", "conditions": { "timeOfDay": ["night"], "weather": ["fog"] } }
+      ]
+    },
+    "brezal-playa": {
+      "entries": [
+        { "species": "nubri", "weight": 60, "levels": [4, 7] },
+        { "species": "nubri", "weight": 40, "levels": [6, 9], "conditions": { "weather": ["rain", "storm"] } },
+        { "species": "chispel", "weight": 10, "levels": [4, 7], "conditions": { "timeOfDay": ["day"] } }
+      ],
+      "special": [{ "species": "nubri", "chance": 0.02, "levels": [9, 11], "variant": "alpha" }]
+    },
+    "cueva-galeria": {
+      "entries": [
+        { "species": "tallux", "weight": 60, "levels": [6, 9] },
+        { "species": "escarchin", "weight": 15, "levels": [8, 10] },
+        { "species": "nocthel", "weight": 12, "levels": [7, 9] }
+      ],
+      "special": [{ "species": "escarchin", "chance": 0.02, "levels": [11, 13], "variant": "alpha" }]
+    }
+  }
+}

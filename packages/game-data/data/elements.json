@@ -1,0 +1,15 @@
+{
+  "rules": { "strong": 1.5, "weak": 0.67, "max": 2, "min": 0.45, "affinity": 1.2 },
+  "elements": [
+    { "id": "igneo",    "name": "Ígneo",    "color": "#e4572e", "strongAgainst": ["flora", "escarcha", "metal"] },
+    { "id": "marea",    "name": "Marea",    "color": "#3a86ff", "strongAgainst": ["igneo", "roca"] },
+    { "id": "flora",    "name": "Flora",    "color": "#4caf50", "strongAgainst": ["marea", "roca"] },
+    { "id": "volt",     "name": "Volt",     "color": "#f6c90e", "strongAgainst": ["marea", "viento"] },
+    { "id": "roca",     "name": "Roca",     "color": "#a1887f", "strongAgainst": ["igneo", "volt", "viento"] },
+    { "id": "escarcha", "name": "Escarcha", "color": "#7fdbff", "strongAgainst": ["flora", "viento"] },
+    { "id": "viento",   "name": "Viento",   "color": "#9ccc65", "strongAgainst": ["flora", "umbra"] },
+    { "id": "metal",    "name": "Metal",    "color": "#90a4ae", "strongAgainst": ["escarcha", "roca", "lumen"] },
+    { "id": "umbra",    "name": "Umbra",    "color": "#7e57c2", "strongAgainst": ["lumen", "metal"] },
+    { "id": "lumen",    "name": "Lumen",    "color": "#ffd54f", "strongAgainst": ["umbra", "volt"] }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "aetherbound",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @aetherbound/client",
+    "build": "npm run typecheck && npm run build -w @aetherbound/client",
+    "typecheck": "tsc -p packages/game-core && tsc -p packages/game-data && tsc -p packages/server-core && tsc -p apps/client",
+    "test": "vitest run",
+    "maps": "node tools/map-gen/generate-tileset.mjs && node tools/map-gen/generate-demo-maps.mjs",
+    "e2e": "node tools/e2e/exploration.e2e.mjs",
+    "sim": "tsx tools/balance-sim/simulate.ts"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.57.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

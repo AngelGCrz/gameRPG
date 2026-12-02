@@ -1,0 +1,15 @@
+{
+  "damage": { "levelMultiplier": 0.4, "levelBase": 2, "divisor": 50, "flat": 2, "minimum": 1, "varianceMin": 0.92, "varianceMax": 1.0 },
+  "critical": { "chance": 0.05, "multiplier": 1.5 },
+  "stages": { "min": -3, "max": 3, "turns": 3, "statBase": 2, "accuracyBase": 3 },
+  "ether": { "max": 100, "start": 40, "regen": 15 },
+  "status": {
+    "burn": { "dotFraction": 0.06, "physicalMultiplier": 0.75 },
+    "paralysis": { "skipChance": 0.25, "speedMultiplier": 0.7 },
+    "poison": { "stepFraction": 0.04 },
+    "sleep": { "minTurns": 1, "maxTurns": 3 }
+  },
+  "flee": { "base": 0.5, "perAttempt": 0.25, "min": 0.2 },
+  "resonance": { "turns": 2 },
+  "maxTurns": 200
+}

@@ -1,0 +1,14 @@
+{
+  "wild": {
+    "shardsBase": 5,
+    "shardsPerLevel": 2,
+    "rarityShardMultiplier": { "common": 1, "uncommon": 1.3, "rare": 1.8, "epic": 2.5, "mythic": 3.5, "legendary": 5 },
+    "alphaShardMultiplier": 2,
+    "drops": [
+      { "item": "sello-basico", "chance": 0.2 },
+      { "item": "balsamo", "chance": 0.15 },
+      { "item": "sello-superior", "chance": 0.04 }
+    ]
+  },
+  "pvp": { "rankedWinGlory": 10, "rankedLossGlory": 3, "casualGlory": 2 }
+}

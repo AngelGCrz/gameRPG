@@ -1,0 +1,48 @@
+{
+  "levelCap": 60,
+  "pathUnlockLevel": 30,
+  "maxBond": 10,
+  "benchXpShare": 0.5,
+  "partySize": 6,
+  "storageCapacity": 300,
+  "xpGroups": [
+    {
+      "id": "fast",
+      "factor": 0.6
+    },
+    {
+      "id": "medium",
+      "factor": 0.8
+    },
+    {
+      "id": "slow",
+      "factor": 1.0
+    }
+  ],
+  "capture": {
+    "syncPulses": 3,
+    "syncMinGapMs": 450,
+    "syncMaxGapMs": 800,
+    "syncLeadMs": 700
+  },
+  "newPlayer": {
+    "starters": [
+      "tallux",
+      "zumbit",
+      "nubri"
+    ],
+    "starterLevel": 5,
+    "items": {
+      "sello-basico": 10,
+      "sello-superior": 3,
+      "sello-nocturno": 2,
+      "sello-marea": 2,
+      "balsamo": 5,
+      "piedra-lunar": 1
+    }
+  },
+  "inventory": {
+    "maxStack": 999,
+    "ledgerRetention": 200
+  }
+}

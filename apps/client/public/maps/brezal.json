@@ -1,0 +1,7503 @@
+{
+ "compressionlevel": -1,
+ "type": "map",
+ "version": "1.10",
+ "tiledversion": "1.10.2",
+ "orientation": "isometric",
+ "renderorder": "right-down",
+ "infinite": false,
+ "width": 48,
+ "height": 40,
+ "tilewidth": 64,
+ "tileheight": 32,
+ "properties": [
+  {
+   "name": "displayName",
+   "type": "string",
+   "value": "Costa de Brezal"
+  },
+  {
+   "name": "music",
+   "type": "string",
+   "value": "brezal"
+  },
+  {
+   "name": "region",
+   "type": "string",
+   "value": "brezal"
+  }
+ ],
+ "tilesets": [
+  {
+   "firstgid": 1,
+   "name": "placeholder",
+   "image": "tileset.png",
+   "imagewidth": 256,
+   "imageheight": 64,
+   "tilewidth": 64,
+   "tileheight": 32,
+   "tilecount": 8,
+   "columns": 4,
+   "margin": 0,
+   "spacing": 0,
+   "tiles": [
+    {
+     "id": 0,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "grass"
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "grass"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "sand"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "path"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "water"
+      },
+      {
+       "name": "walkable",
+       "type": "bool",
+       "value": false
+      }
+     ],
+     "animation": [
+      {
+       "tileid": 4,
+       "duration": 600
+      },
+      {
+       "tileid": 5,
+       "duration": 600
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "water"
+      },
+      {
+       "name": "walkable",
+       "type": "bool",
+       "value": false
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "cave"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "properties": [
+      {
+       "name": "terrain",
+       "type": "string",
+       "value": "cave_wall"
+      },
+      {
+       "name": "walkable",
+       "type": "bool",
+       "value": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "id": 1,
+   "name": "ground",
+   "type": "tilelayer",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 40,
+   "opacity": 1,
+   "visible": true,
+   "data": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    5,
+    5,
+    5,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    5,
+    5,
+    5,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": 2,
+   "name": "decor",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "objects": [
+    {
+     "id": 1,
+     "name": "Casa de Oriel",
+     "type": "building",
+     "x": 224,
+     "y": 704,
+     "width": 96,
+     "height": 96,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "label",
+       "type": "string",
+       "value": "Casa de Oriel"
+      },
+      {
+       "name": "style",
+       "type": "string",
+       "value": "house_blue"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Santuario",
+     "type": "building",
+     "x": 480,
+     "y": 672,
+     "width": 128,
+     "height": 96,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "label",
+       "type": "string",
+       "value": "Santuario"
+      },
+      {
+       "name": "style",
+       "type": "string",
+       "value": "sanctuary"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "name": "Casa",
+     "type": "building",
+     "x": 256,
+     "y": 896,
+     "width": 96,
+     "height": 96,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "label",
+       "type": "string",
+       "value": "Casa"
+      },
+      {
+       "name": "style",
+       "type": "string",
+       "value": "house_red"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "name": "Tienda",
+     "type": "building",
+     "x": 544,
+     "y": 896,
+     "width": 96,
+     "height": 96,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "label",
+       "type": "string",
+       "value": "Tienda de Mirr"
+      },
+      {
+       "name": "style",
+       "type": "string",
+       "value": "house_green"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "name": "Boca de la cueva",
+     "type": "cave_entrance",
+     "x": 352,
+     "y": 0,
+     "width": 96,
+     "height": 64,
+     "rotation": 0,
+     "visible": true,
+     "properties": []
+    },
+    {
+     "id": 6,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "name": "",
+     "type": "tree",
+     "x": 144,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "name": "",
+     "type": "tree",
+     "x": 176,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "name": "",
+     "type": "tree",
+     "x": 208,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "name": "",
+     "type": "tree",
+     "x": 240,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "name": "",
+     "type": "tree",
+     "x": 272,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "name": "",
+     "type": "tree",
+     "x": 528,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "name": "",
+     "type": "tree",
+     "x": 592,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "name": "",
+     "type": "tree",
+     "x": 656,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 15,
+     "name": "",
+     "type": "tree",
+     "x": 720,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "name": "",
+     "type": "tree",
+     "x": 752,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 17,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "name": "",
+     "type": "tree",
+     "x": 816,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "name": "",
+     "type": "tree",
+     "x": 848,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 20,
+     "name": "",
+     "type": "tree",
+     "x": 880,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 21,
+     "name": "",
+     "type": "tree",
+     "x": 944,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 22,
+     "name": "",
+     "type": "tree",
+     "x": 976,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 23,
+     "name": "",
+     "type": "tree",
+     "x": 1008,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 24,
+     "name": "",
+     "type": "tree",
+     "x": 1040,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 25,
+     "name": "",
+     "type": "tree",
+     "x": 1072,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 26,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 27,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 28,
+     "name": "",
+     "type": "tree",
+     "x": 1168,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 29,
+     "name": "",
+     "type": "tree",
+     "x": 1200,
+     "y": 16,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 30,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 31,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 32,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 33,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 34,
+     "name": "",
+     "type": "tree",
+     "x": 176,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 35,
+     "name": "",
+     "type": "tree",
+     "x": 208,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 36,
+     "name": "",
+     "type": "tree",
+     "x": 240,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 37,
+     "name": "",
+     "type": "tree",
+     "x": 272,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 38,
+     "name": "",
+     "type": "tree",
+     "x": 528,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 39,
+     "name": "",
+     "type": "tree",
+     "x": 560,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 40,
+     "name": "",
+     "type": "tree",
+     "x": 592,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 41,
+     "name": "",
+     "type": "tree",
+     "x": 624,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 42,
+     "name": "",
+     "type": "tree",
+     "x": 656,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 43,
+     "name": "",
+     "type": "tree",
+     "x": 688,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 44,
+     "name": "",
+     "type": "tree",
+     "x": 720,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 45,
+     "name": "",
+     "type": "tree",
+     "x": 752,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 46,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 47,
+     "name": "",
+     "type": "tree",
+     "x": 816,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 48,
+     "name": "",
+     "type": "tree",
+     "x": 880,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 49,
+     "name": "",
+     "type": "tree",
+     "x": 912,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 50,
+     "name": "",
+     "type": "tree",
+     "x": 944,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 51,
+     "name": "",
+     "type": "tree",
+     "x": 1008,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 52,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 53,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 54,
+     "name": "",
+     "type": "tree",
+     "x": 1168,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 55,
+     "name": "",
+     "type": "tree",
+     "x": 1200,
+     "y": 48,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 56,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 57,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 58,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 59,
+     "name": "",
+     "type": "tree",
+     "x": 144,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 60,
+     "name": "",
+     "type": "tree",
+     "x": 208,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 61,
+     "name": "",
+     "type": "tree",
+     "x": 624,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 62,
+     "name": "",
+     "type": "tree",
+     "x": 720,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 63,
+     "name": "",
+     "type": "tree",
+     "x": 848,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 64,
+     "name": "",
+     "type": "tree",
+     "x": 944,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 65,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 66,
+     "name": "",
+     "type": "tree",
+     "x": 1232,
+     "y": 80,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 67,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 68,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 69,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 70,
+     "name": "",
+     "type": "tree",
+     "x": 176,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 71,
+     "name": "",
+     "type": "tree",
+     "x": 528,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 72,
+     "name": "",
+     "type": "tree",
+     "x": 944,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 73,
+     "name": "",
+     "type": "tree",
+     "x": 976,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 74,
+     "name": "",
+     "type": "tree",
+     "x": 1040,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 75,
+     "name": "",
+     "type": "tree",
+     "x": 1072,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 76,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 77,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 78,
+     "name": "",
+     "type": "tree",
+     "x": 1232,
+     "y": 112,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 79,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 144,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 80,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 144,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 81,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 144,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 82,
+     "name": "",
+     "type": "tree",
+     "x": 976,
+     "y": 144,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 83,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 176,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 84,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 176,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 85,
+     "name": "",
+     "type": "tree",
+     "x": 752,
+     "y": 176,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 86,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 176,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 87,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 208,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 88,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 208,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 89,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 208,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 90,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 208,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 91,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 240,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 92,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 240,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 93,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 240,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 94,
+     "name": "",
+     "type": "tree",
+     "x": 720,
+     "y": 240,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 95,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 272,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 96,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 272,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 97,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 272,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 98,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 304,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 99,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 304,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 100,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 304,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 101,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 336,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 102,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 336,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 103,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 368,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 104,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 400,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 105,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 400,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 106,
+     "name": "",
+     "type": "tree",
+     "x": 560,
+     "y": 400,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 107,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 432,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 108,
+     "name": "",
+     "type": "tree",
+     "x": 496,
+     "y": 432,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 109,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 432,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 110,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 464,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 111,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 496,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 112,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 496,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 113,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 528,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 114,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 528,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 115,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 528,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 116,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 117,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 118,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 592,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 119,
+     "name": "",
+     "type": "tree",
+     "x": 880,
+     "y": 592,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 120,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 624,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 121,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 624,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 122,
+     "name": "",
+     "type": "tree",
+     "x": 336,
+     "y": 624,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 123,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 656,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 124,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 656,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 125,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 688,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 126,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 720,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 127,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 720,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 128,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 720,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 129,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 720,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 130,
+     "name": "",
+     "type": "tree",
+     "x": 176,
+     "y": 720,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 131,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 752,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 132,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 752,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 133,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 752,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 134,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 784,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 135,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 784,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 136,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 784,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 137,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 784,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 138,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 816,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 139,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 816,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 140,
+     "name": "",
+     "type": "tree",
+     "x": 1040,
+     "y": 816,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 141,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 848,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 142,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 848,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 143,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 880,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 144,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 912,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 145,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 912,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 146,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 912,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 147,
+     "name": "",
+     "type": "tree",
+     "x": 144,
+     "y": 912,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 148,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 944,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 149,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 944,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 150,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 944,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 151,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 944,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 152,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 976,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 153,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 976,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 154,
+     "name": "",
+     "type": "tree",
+     "x": 1072,
+     "y": 976,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 155,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 1008,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 156,
+     "name": "",
+     "type": "tree",
+     "x": 464,
+     "y": 1008,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 157,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 1040,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 158,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 1040,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 159,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 1040,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 160,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 1072,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 161,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 1072,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 162,
+     "name": "",
+     "type": "tree",
+     "x": 592,
+     "y": 1104,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 163,
+     "name": "",
+     "type": "tree",
+     "x": 624,
+     "y": 1104,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 164,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 1104,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 165,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 1136,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 166,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 1136,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 167,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 1136,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 168,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 169,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 170,
+     "name": "",
+     "type": "tree",
+     "x": 144,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 171,
+     "name": "",
+     "type": "tree",
+     "x": 176,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 172,
+     "name": "",
+     "type": "tree",
+     "x": 304,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 173,
+     "name": "",
+     "type": "tree",
+     "x": 592,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 174,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 175,
+     "name": "",
+     "type": "tree",
+     "x": 976,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 176,
+     "name": "",
+     "type": "tree",
+     "x": 1040,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 177,
+     "name": "",
+     "type": "tree",
+     "x": 1200,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 178,
+     "name": "",
+     "type": "tree",
+     "x": 1232,
+     "y": 1168,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 179,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 180,
+     "name": "",
+     "type": "tree",
+     "x": 208,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 181,
+     "name": "",
+     "type": "tree",
+     "x": 272,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 182,
+     "name": "",
+     "type": "tree",
+     "x": 432,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 183,
+     "name": "",
+     "type": "tree",
+     "x": 496,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 184,
+     "name": "",
+     "type": "tree",
+     "x": 560,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 185,
+     "name": "",
+     "type": "tree",
+     "x": 624,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 186,
+     "name": "",
+     "type": "tree",
+     "x": 720,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 187,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 188,
+     "name": "",
+     "type": "tree",
+     "x": 912,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 189,
+     "name": "",
+     "type": "tree",
+     "x": 944,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 190,
+     "name": "",
+     "type": "tree",
+     "x": 1040,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 191,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 192,
+     "name": "",
+     "type": "tree",
+     "x": 1200,
+     "y": 1200,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 193,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 194,
+     "name": "",
+     "type": "tree",
+     "x": 48,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 195,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 196,
+     "name": "",
+     "type": "tree",
+     "x": 144,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 197,
+     "name": "",
+     "type": "tree",
+     "x": 176,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 198,
+     "name": "",
+     "type": "tree",
+     "x": 240,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 199,
+     "name": "",
+     "type": "tree",
+     "x": 272,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 200,
+     "name": "",
+     "type": "tree",
+     "x": 304,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 201,
+     "name": "",
+     "type": "tree",
+     "x": 336,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 202,
+     "name": "",
+     "type": "tree",
+     "x": 368,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 203,
+     "name": "",
+     "type": "tree",
+     "x": 400,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 204,
+     "name": "",
+     "type": "tree",
+     "x": 464,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 205,
+     "name": "",
+     "type": "tree",
+     "x": 496,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 206,
+     "name": "",
+     "type": "tree",
+     "x": 528,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 207,
+     "name": "",
+     "type": "tree",
+     "x": 560,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 208,
+     "name": "",
+     "type": "tree",
+     "x": 592,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 209,
+     "name": "",
+     "type": "tree",
+     "x": 624,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 210,
+     "name": "",
+     "type": "tree",
+     "x": 656,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 211,
+     "name": "",
+     "type": "tree",
+     "x": 688,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 212,
+     "name": "",
+     "type": "tree",
+     "x": 752,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 213,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 214,
+     "name": "",
+     "type": "tree",
+     "x": 816,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 215,
+     "name": "",
+     "type": "tree",
+     "x": 848,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 216,
+     "name": "",
+     "type": "tree",
+     "x": 880,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 217,
+     "name": "",
+     "type": "tree",
+     "x": 912,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 218,
+     "name": "",
+     "type": "tree",
+     "x": 976,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 219,
+     "name": "",
+     "type": "tree",
+     "x": 1008,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 220,
+     "name": "",
+     "type": "tree",
+     "x": 1040,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 221,
+     "name": "",
+     "type": "tree",
+     "x": 1072,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 222,
+     "name": "",
+     "type": "tree",
+     "x": 1104,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 223,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 224,
+     "name": "",
+     "type": "tree",
+     "x": 1168,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 225,
+     "name": "",
+     "type": "tree",
+     "x": 1200,
+     "y": 1232,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 226,
+     "name": "",
+     "type": "tree",
+     "x": 16,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 227,
+     "name": "",
+     "type": "tree",
+     "x": 80,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 228,
+     "name": "",
+     "type": "tree",
+     "x": 112,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 229,
+     "name": "",
+     "type": "tree",
+     "x": 176,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 230,
+     "name": "",
+     "type": "tree",
+     "x": 208,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 231,
+     "name": "",
+     "type": "tree",
+     "x": 304,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 232,
+     "name": "",
+     "type": "tree",
+     "x": 336,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 233,
+     "name": "",
+     "type": "tree",
+     "x": 368,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 234,
+     "name": "",
+     "type": "tree",
+     "x": 400,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 235,
+     "name": "",
+     "type": "tree",
+     "x": 432,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 236,
+     "name": "",
+     "type": "tree",
+     "x": 464,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 237,
+     "name": "",
+     "type": "tree",
+     "x": 496,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 238,
+     "name": "",
+     "type": "tree",
+     "x": 528,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 239,
+     "name": "",
+     "type": "tree",
+     "x": 624,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 240,
+     "name": "",
+     "type": "tree",
+     "x": 656,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 241,
+     "name": "",
+     "type": "tree",
+     "x": 688,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 242,
+     "name": "",
+     "type": "tree",
+     "x": 720,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 243,
+     "name": "",
+     "type": "tree",
+     "x": 752,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 244,
+     "name": "",
+     "type": "tree",
+     "x": 784,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 245,
+     "name": "",
+     "type": "tree",
+     "x": 816,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 246,
+     "name": "",
+     "type": "tree",
+     "x": 880,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 247,
+     "name": "",
+     "type": "tree",
+     "x": 944,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 248,
+     "name": "",
+     "type": "tree",
+     "x": 976,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 249,
+     "name": "",
+     "type": "tree",
+     "x": 1008,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 250,
+     "name": "",
+     "type": "tree",
+     "x": 1040,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 251,
+     "name": "",
+     "type": "tree",
+     "x": 1072,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 252,
+     "name": "",
+     "type": "tree",
+     "x": 1136,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 253,
+     "name": "",
+     "type": "tree",
+     "x": 1168,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "pine"
+      }
+     ]
+    },
+    {
+     "id": 254,
+     "name": "",
+     "type": "tree",
+     "x": 1200,
+     "y": 1264,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "variant",
+       "type": "string",
+       "value": "oak"
+      }
+     ]
+    },
+    {
+     "id": 255,
+     "name": "",
+     "type": "rock",
+     "x": 1200,
+     "y": 880,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    },
+    {
+     "id": 256,
+     "name": "",
+     "type": "rock",
+     "x": 752,
+     "y": 496,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    },
+    {
+     "id": 257,
+     "name": "",
+     "type": "rock",
+     "x": 240,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    },
+    {
+     "id": 258,
+     "name": "",
+     "type": "rock",
+     "x": 1296,
+     "y": 272,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "large"
+      }
+     ]
+    },
+    {
+     "id": 259,
+     "name": "",
+     "type": "rock",
+     "x": 656,
+     "y": 592,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "large"
+      }
+     ]
+    },
+    {
+     "id": 260,
+     "name": "",
+     "type": "rock",
+     "x": 304,
+     "y": 560,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    },
+    {
+     "id": 261,
+     "name": "",
+     "type": "rock",
+     "x": 464,
+     "y": 1136,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    },
+    {
+     "id": 262,
+     "name": "",
+     "type": "rock",
+     "x": 112,
+     "y": 464,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    },
+    {
+     "id": 263,
+     "name": "",
+     "type": "rock",
+     "x": 720,
+     "y": 464,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "large"
+      }
+     ]
+    },
+    {
+     "id": 264,
+     "name": "",
+     "type": "rock",
+     "x": 1328,
+     "y": 1072,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    },
+    {
+     "id": 265,
+     "name": "",
+     "type": "rock",
+     "x": 80,
+     "y": 816,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "size",
+       "type": "string",
+       "value": "small"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "interactive",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "objects": [
+    {
+     "id": 266,
+     "name": "Cartel",
+     "type": "sign",
+     "x": 448,
+     "y": 608,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "text",
+       "type": "string",
+       "value": "Norte: Cueva de Brezal.\nEste: playa y prado de hierba alta."
+      }
+     ]
+    },
+    {
+     "id": 267,
+     "name": "Cartel playa",
+     "type": "sign",
+     "x": 1152,
+     "y": 672,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "text",
+       "type": "string",
+       "value": "Cuidado: los Nubrí salvajes son tímidos pero rápidos."
+      }
+     ]
+    },
+    {
+     "id": 268,
+     "name": "Piedra de Resonancia",
+     "type": "resonance_stone",
+     "x": 624,
+     "y": 784,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "text",
+       "type": "string",
+       "value": "La Piedra de Resonancia vibra. Punto de viaje rápido registrado."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "npcs",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "objects": [
+    {
+     "id": 269,
+     "name": "Oriel",
+     "type": "npc",
+     "x": 384,
+     "y": 800,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "displayName",
+       "type": "string",
+       "value": "Oriel"
+      },
+      {
+       "name": "look",
+       "type": "string",
+       "value": "mentor"
+      },
+      {
+       "name": "wanderRadius",
+       "type": "int",
+       "value": 0
+      },
+      {
+       "name": "dialogue",
+       "type": "string",
+       "value": "¡Por fin despiertas!|El prado al este está lleno de Vaelkin salvajes.|Si te acercas a uno, empezará un encuentro."
+      }
+     ]
+    },
+    {
+     "id": 270,
+     "name": "Mirr",
+     "type": "npc",
+     "x": 544,
+     "y": 800,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "displayName",
+       "type": "string",
+       "value": "Mirr"
+      },
+      {
+       "name": "look",
+       "type": "string",
+       "value": "merchant"
+      },
+      {
+       "name": "wanderRadius",
+       "type": "int",
+       "value": 1
+      },
+      {
+       "name": "dialogue",
+       "type": "string",
+       "value": "¡Bienvenido a la tienda de Mirr!|Todavía estoy colocando el género. Vuelve pronto."
+      }
+     ]
+    },
+    {
+     "id": 271,
+     "name": "Nilo",
+     "type": "npc",
+     "x": 640,
+     "y": 960,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "displayName",
+       "type": "string",
+       "value": "Nilo"
+      },
+      {
+       "name": "look",
+       "type": "string",
+       "value": "kid"
+      },
+      {
+       "name": "wanderRadius",
+       "type": "int",
+       "value": 3
+      },
+      {
+       "name": "dialogue",
+       "type": "string",
+       "value": "¿Has visto la cueva del norte?|Dicen que dentro hay cristales que brillan."
+      }
+     ]
+    },
+    {
+     "id": 272,
+     "name": "Pescadora",
+     "type": "npc",
+     "x": 1152,
+     "y": 576,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": [
+      {
+       "name": "displayName",
+       "type": "string",
+       "value": "Bera"
+      },
+      {
+       "name": "look",
+       "type": "string",
+       "value": "fisher"
+      },
+      {
+       "name": "wanderRadius",
+       "type": "int",
+       "value": 2
+      },
+      {
+       "name": "dialogue",
+       "type": "string",
+       "value": "Hoy el mar está tranquilo.|Los Nubrí juegan en la orilla al atardecer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "spawns",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "objects": [
+    {
+     "id": 273,
+     "name": "Prado",
+     "type": "creature_zone",
+     "x": 768,
+     "y": 224,
+     "width": 320,
+     "height": 320,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "table",
+       "type": "string",
+       "value": "brezal-prado"
+      },
+      {
+       "name": "max",
+       "type": "int",
+       "value": 4
+      },
+      {
+       "name": "respawnSeconds",
+       "type": "int",
+       "value": 8
+      }
+     ]
+    },
+    {
+     "id": 274,
+     "name": "Playa",
+     "type": "creature_zone",
+     "x": 1088,
+     "y": 736,
+     "width": 128,
+     "height": 384,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "table",
+       "type": "string",
+       "value": "brezal-playa"
+      },
+      {
+       "name": "max",
+       "type": "int",
+       "value": 3
+      },
+      {
+       "name": "respawnSeconds",
+       "type": "int",
+       "value": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "transitions",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "objects": [
+    {
+     "id": 275,
+     "name": "A la cueva",
+     "type": "transition",
+     "x": 352,
+     "y": 64,
+     "width": 96,
+     "height": 32,
+     "rotation": 0,
+     "visible": true,
+     "properties": [
+      {
+       "name": "targetMap",
+       "type": "string",
+       "value": "cueva"
+      },
+      {
+       "name": "targetSpawn",
+       "type": "string",
+       "value": "from_brezal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "spawn_points",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "objects": [
+    {
+     "id": 276,
+     "name": "default",
+     "type": "player_spawn",
+     "x": 496,
+     "y": 848,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 277,
+     "name": "from_cueva",
+     "type": "player_spawn",
+     "x": 400,
+     "y": 144,
+     "width": 0,
+     "height": 0,
+     "rotation": 0,
+     "visible": true,
+     "point": true,
+     "properties": []
+    }
+   ]
+  }
+ ],
+ "nextlayerid": 8,
+ "nextobjectid": 278
+}

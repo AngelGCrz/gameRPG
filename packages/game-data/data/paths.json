@@ -1,0 +1,6 @@
+[
+  { "id": "agresor",  "name": "Agresor",  "description": "Maximiza el daño a costa de la defensa.",     "statModifiers": { "atk": 1.1, "pow": 1.1, "def": 0.95, "res": 0.95 } },
+  { "id": "guardian", "name": "Guardián", "description": "Aguanta golpes y protege al equipo.",          "statModifiers": { "hp": 1.1, "def": 1.1, "res": 1.1, "spd": 0.9 } },
+  { "id": "tactico",  "name": "Táctico",  "description": "Velocidad y control del ritmo del combate.",  "statModifiers": { "spd": 1.12, "pow": 1.05, "hp": 0.95 } },
+  { "id": "soporte",  "name": "Soporte",  "description": "Resistencia y utilidad a largo plazo.",       "statModifiers": { "hp": 1.08, "res": 1.12, "atk": 0.92 } }
+]

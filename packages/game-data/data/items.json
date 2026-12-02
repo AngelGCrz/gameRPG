@@ -1,0 +1,8 @@
+[
+  { "id": "sello-basico",   "name": "Sello de Resonancia", "description": "Sello estándar para capturar Vaelkin.", "category": "seal", "multiplier": 1, "bonuses": [] },
+  { "id": "sello-superior", "name": "Sello Superior",      "description": "Sintoniza mejor con criaturas esquivas.", "category": "seal", "multiplier": 1.5, "bonuses": [] },
+  { "id": "sello-nocturno", "name": "Sello Nocturno",      "description": "Muy eficaz al atardecer y de noche.", "category": "seal", "multiplier": 1, "bonuses": [{ "timeOfDay": ["dusk", "night"], "multiplier": 2.5 }] },
+  { "id": "sello-marea",    "name": "Sello de Marea",      "description": "Eficaz con criaturas de Marea, y aún más bajo la lluvia.", "category": "seal", "multiplier": 1, "bonuses": [{ "targetElements": ["marea"], "multiplier": 2 }, { "targetElements": ["marea"], "weather": ["rain", "storm"], "multiplier": 2.5 }] },
+  { "id": "balsamo",        "name": "Bálsamo",             "description": "Restaura el 40 % de la vida.", "category": "heal", "healFraction": 0.4 },
+  { "id": "piedra-lunar",   "name": "Piedra Lunar",        "description": "Hace evolucionar a ciertas criaturas de noche.", "category": "evolution" }
+]

@@ -1,0 +1,13 @@
+{
+  "dayLengthMinutes": 120,
+  "phases": [
+    { "id": "dawn", "minutes": 15 },
+    { "id": "day", "minutes": 60 },
+    { "id": "dusk", "minutes": 15 },
+    { "id": "night", "minutes": 30 }
+  ],
+  "regions": {
+    "brezal": { "indoor": false, "weatherSlotMinutes": 30, "weather": { "clear": 50, "rain": 25, "storm": 10, "fog": 15 } },
+    "cueva": { "indoor": true }
+  }
+}

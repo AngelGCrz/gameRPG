@@ -1,0 +1,34 @@
+{
+  "formats": {
+    "clasificatorio": { "name": "Clasificatorio estándar", "ranked": true,  "level": 50,   "maxPotential": true,  "teamSize": 6, "picks": 4, "bannedRarities": ["legendary"] },
+    "casual":         { "name": "Arena casual",            "ranked": false, "level": 50,   "maxPotential": true,  "teamSize": 6, "picks": 4, "bannedRarities": ["legendary"] },
+    "duelo-libre":    { "name": "Duelo libre",             "ranked": false, "level": null, "maxPotential": false, "teamSize": 6, "picks": 6, "bannedRarities": [] }
+  },
+  "turn": { "seconds": 45, "reserveSeconds": 300, "previewSeconds": 60 },
+  "matchmaking": { "baseWindow": 100, "windowGrowthPerSecond": 5, "maxWindow": 400 },
+  "glicko": { "initialRating": 1500, "initialRd": 350, "initialVolatility": 0.06, "tau": 0.5 },
+  "leagues": [
+    { "id": "bronce",   "name": "Bronce",   "minRating": 0 },
+    { "id": "plata",    "name": "Plata",    "minRating": 1200 },
+    { "id": "oro",      "name": "Oro",      "minRating": 1400 },
+    { "id": "platino",  "name": "Platino",  "minRating": 1600 },
+    { "id": "diamante", "name": "Diamante", "minRating": 1800 },
+    { "id": "maestro",  "name": "Maestro",  "minRating": 2000 }
+  ],
+  "topLeague": { "id": "resonante", "name": "Resonante", "size": 500, "minRating": 2000 },
+  "seasons": [
+    { "id": "t1", "name": "Temporada 1: Despertar", "start": "2026-11-01T00:00:00Z", "end": "2026-12-27T00:00:00Z" },
+    { "id": "t2", "name": "Temporada 2: Ecos",      "start": "2026-12-27T00:00:00Z", "end": "2027-02-21T00:00:00Z" }
+  ],
+  "seasonReset": { "keepFraction": 0.5, "minRd": 200 },
+  "seasonRewards": {
+    "bronce":    { "glory": 20,  "title": null },
+    "plata":     { "glory": 40,  "title": null },
+    "oro":       { "glory": 80,  "title": "Vinculador de Oro" },
+    "platino":   { "glory": 140, "title": "Vinculador de Platino" },
+    "diamante":  { "glory": 220, "title": "Vinculador de Diamante" },
+    "maestro":   { "glory": 320, "title": "Maestro de Resonancia" },
+    "resonante": { "glory": 500, "title": "Resonante de la Temporada" }
+  },
+  "tournament": { "winPoints": 3, "lossPoints": 0, "byePoints": 3, "rewards": [ { "place": 1, "glory": 150 }, { "place": 2, "glory": 90 }, { "place": 3, "glory": 60 }, { "place": 4, "glory": 40 } ] }
+}

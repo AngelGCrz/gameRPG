@@ -1,0 +1,490 @@
+[
+ {
+  "id": "lanzarrocas",
+  "name": "Lanzarrocas",
+  "description": "Lanza piedras al rival.",
+  "element": "roca",
+  "category": "physical",
+  "power": 40,
+  "accuracy": 95,
+  "etherCost": 0,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "coraza",
+  "name": "Coraza",
+  "description": "Endurece el cuerpo: Defensa +2.",
+  "element": "roca",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "etherCost": 20,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "stat",
+    "target": "self",
+    "stat": "def",
+    "stages": 2,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "avalancha",
+  "name": "Avalancha",
+  "description": "Una lluvia de rocas aplastante.",
+  "element": "roca",
+  "category": "physical",
+  "power": 85,
+  "accuracy": 90,
+  "etherCost": 45,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "garra-ferrea",
+  "name": "Garra Férrea",
+  "description": "Zarpazo con garras de metal.",
+  "element": "metal",
+  "category": "physical",
+  "power": 60,
+  "accuracy": 95,
+  "etherCost": 20,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "espejo-metal",
+  "name": "Espejo de Metal",
+  "description": "Pulimenta su coraza: Resistencia +2.",
+  "element": "metal",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "etherCost": 20,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "stat",
+    "target": "self",
+    "stat": "res",
+    "stages": 2,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "chispazo",
+  "name": "Chispazo",
+  "description": "Descarga leve. Puede paralizar.",
+  "element": "volt",
+  "category": "ether",
+  "power": 40,
+  "accuracy": 100,
+  "etherCost": 0,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "paralysis",
+    "chance": 0.1
+   }
+  ]
+ },
+ {
+  "id": "onda-voltio",
+  "name": "Onda Voltio",
+  "description": "Onda eléctrica. A menudo paraliza.",
+  "element": "volt",
+  "category": "ether",
+  "power": 65,
+  "accuracy": 95,
+  "etherCost": 25,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "paralysis",
+    "chance": 0.3
+   }
+  ]
+ },
+ {
+  "id": "rayo-tormenta",
+  "name": "Rayo de Tormenta",
+  "description": "Invoca un rayo devastador.",
+  "element": "volt",
+  "category": "ether",
+  "power": 95,
+  "accuracy": 85,
+  "etherCost": 50,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "rafaga",
+  "name": "Ráfaga",
+  "description": "Golpe de aire comprimido.",
+  "element": "viento",
+  "category": "ether",
+  "power": 45,
+  "accuracy": 100,
+  "etherCost": 0,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "vendaval",
+  "name": "Vendaval",
+  "description": "Viento cortante.",
+  "element": "viento",
+  "category": "ether",
+  "power": 75,
+  "accuracy": 95,
+  "etherCost": 35,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "viento-raudo",
+  "name": "Viento Raudo",
+  "description": "Se impulsa con el viento: Velocidad +2.",
+  "element": "viento",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "etherCost": 15,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "stat",
+    "target": "self",
+    "stat": "spd",
+    "stages": 2,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "burbuja",
+  "name": "Burbuja",
+  "description": "Dispara burbujas a presión.",
+  "element": "marea",
+  "category": "ether",
+  "power": 40,
+  "accuracy": 100,
+  "etherCost": 0,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "hidrochorro",
+  "name": "Hidrochorro",
+  "description": "Chorro de agua potente.",
+  "element": "marea",
+  "category": "ether",
+  "power": 70,
+  "accuracy": 95,
+  "etherCost": 30,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "marea-calma",
+  "name": "Marea Calma",
+  "description": "Recupera el 30 % de la vida.",
+  "element": "marea",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "etherCost": 30,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "heal",
+    "fraction": 0.3
+   }
+  ]
+ },
+ {
+  "id": "sombra-furtiva",
+  "name": "Sombra Furtiva",
+  "description": "Ataca desde las sombras. Siempre golpea primero.",
+  "element": "umbra",
+  "category": "physical",
+  "power": 45,
+  "accuracy": 100,
+  "etherCost": 10,
+  "priority": 1,
+  "effects": []
+ },
+ {
+  "id": "marca-umbria",
+  "name": "Marca Umbría",
+  "description": "Marca al rival: Defensa y Resistencia −1.",
+  "element": "umbra",
+  "category": "status",
+  "power": 0,
+  "accuracy": 95,
+  "etherCost": 20,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "stat",
+    "target": "foe",
+    "stat": "def",
+    "stages": -1,
+    "chance": 1
+   },
+   {
+    "type": "stat",
+    "target": "foe",
+    "stat": "res",
+    "stages": -1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "pesadilla",
+  "name": "Pesadilla",
+  "description": "Sume al rival en un sueño inquieto.",
+  "element": "umbra",
+  "category": "status",
+  "power": 0,
+  "accuracy": 55,
+  "etherCost": 35,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "sleep",
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "ascua",
+  "name": "Ascua",
+  "description": "Pequeña llama. Puede quemar.",
+  "element": "igneo",
+  "category": "ether",
+  "power": 40,
+  "accuracy": 100,
+  "etherCost": 0,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "burn",
+    "chance": 0.1
+   }
+  ]
+ },
+ {
+  "id": "zarpazo-igneo",
+  "name": "Zarpazo Ígneo",
+  "description": "Garras ardientes. Puede quemar.",
+  "element": "igneo",
+  "category": "physical",
+  "power": 65,
+  "accuracy": 95,
+  "etherCost": 25,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "burn",
+    "chance": 0.1
+   }
+  ]
+ },
+ {
+  "id": "llamarada",
+  "name": "Llamarada",
+  "description": "Torrente de fuego. A menudo quema.",
+  "element": "igneo",
+  "category": "ether",
+  "power": 85,
+  "accuracy": 90,
+  "etherCost": 40,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "burn",
+    "chance": 0.3
+   }
+  ]
+ },
+ {
+  "id": "latigo-cepa",
+  "name": "Látigo Cepa",
+  "description": "Azota con lianas.",
+  "element": "flora",
+  "category": "physical",
+  "power": 45,
+  "accuracy": 100,
+  "etherCost": 0,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "espora-toxica",
+  "name": "Espora Tóxica",
+  "description": "Envenena al rival.",
+  "element": "flora",
+  "category": "status",
+  "power": 0,
+  "accuracy": 85,
+  "etherCost": 25,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "poison",
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "polen-somnifero",
+  "name": "Polen Somnífero",
+  "description": "Polen que duerme al rival.",
+  "element": "flora",
+  "category": "status",
+  "power": 0,
+  "accuracy": 60,
+  "etherCost": 30,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "status",
+    "status": "sleep",
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "hoja-afilada",
+  "name": "Hoja Afilada",
+  "description": "Hojas como cuchillas.",
+  "element": "flora",
+  "category": "physical",
+  "power": 75,
+  "accuracy": 95,
+  "etherCost": 35,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "escarcha",
+  "name": "Escarcha",
+  "description": "Aliento helado: puede bajar la Velocidad.",
+  "element": "escarcha",
+  "category": "ether",
+  "power": 40,
+  "accuracy": 100,
+  "etherCost": 0,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "stat",
+    "target": "foe",
+    "stat": "spd",
+    "stages": -1,
+    "chance": 0.3
+   }
+  ]
+ },
+ {
+  "id": "ventisca",
+  "name": "Ventisca",
+  "description": "Tormenta de hielo.",
+  "element": "escarcha",
+  "category": "ether",
+  "power": 85,
+  "accuracy": 90,
+  "etherCost": 45,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "destello",
+  "name": "Destello",
+  "description": "Haz de luz concentrada.",
+  "element": "lumen",
+  "category": "ether",
+  "power": 50,
+  "accuracy": 100,
+  "etherCost": 10,
+  "priority": 0,
+  "effects": []
+ },
+ {
+  "id": "aura-luminica",
+  "name": "Aura Lumínica",
+  "description": "Cura el 25 % y Resistencia +1.",
+  "element": "lumen",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "etherCost": 30,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "heal",
+    "fraction": 0.25
+   },
+   {
+    "type": "stat",
+    "target": "self",
+    "stat": "res",
+    "stages": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "cortina-niebla",
+  "name": "Cortina de Niebla",
+  "description": "Se oculta en la niebla: Evasión +1.",
+  "element": "viento",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "etherCost": 20,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "stat",
+    "target": "self",
+    "stat": "eva",
+    "stages": 1,
+    "chance": 1
+   }
+  ]
+ },
+ {
+  "id": "polvo-cegador",
+  "name": "Polvo Cegador",
+  "description": "Ciega al rival: Precisión −1.",
+  "element": "roca",
+  "category": "status",
+  "power": 0,
+  "accuracy": 100,
+  "etherCost": 15,
+  "priority": 0,
+  "effects": [
+   {
+    "type": "stat",
+    "target": "foe",
+    "stat": "acc",
+    "stages": -1,
+    "chance": 1
+   }
+  ]
+ }
+]
